@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=Archivo+Black&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Event","name":"Ethereum 2027","startDate":"2027-01-04T14:00:00Z","endDate":"2027-01-04T16:45:00Z","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","isAccessibleForFree":true,"location":{"@type":"VirtualLocation","url":"https://x.com/marilyn100x"},"description":"A free online Ethereum conference. Three panels on what happened in 2026, who is doing what, and what ETH should be worth.","organizer":[{"@type":"Person","name":"Marilyn","url":"https://x.com/marilyn100x"},{"@type":"Person","name":"Francesco Andreoli","url":"https://x.com/francescoswiss"}]}
+{"@context":"https://schema.org","@type":"Event","name":"Ethereum 2027","startDate":"2027-01-04T14:00:00Z","endDate":"2027-01-04T16:45:00Z","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","isAccessibleForFree":true,"location":[{"@type":"VirtualLocation","url":"https://x.com/marilyn100x"},{"@type":"VirtualLocation","url":"https://x.com/francescoswiss"}],"description":"A free online Ethereum conference. Three panels on what happened in 2026, who is doing what, and what ETH should be worth.","organizer":[{"@type":"Person","name":"Marilyn","url":"https://x.com/marilyn100x"},{"@type":"Person","name":"Francesco Andreoli","url":"https://x.com/francescoswiss"}]}
 </script>
 <style>
 :root{
@@ -146,9 +146,8 @@ section{padding:clamp(56px,8vw,112px) 0;border-bottom:1.5px solid var(--line)}
 .dark .count div{background:var(--paper);color:var(--ink)}
 .two{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
 @media(max-width:860px){.two{grid-template-columns:1fr}}
-.zones{list-style:none;padding:0;margin:0;font-family:var(--mono);text-transform:uppercase;font-size:13px}
+.zones{list-style:none;padding:0;margin:0;font-family:var(--display);text-transform:uppercase;font-size:clamp(22px,2.6vw,34px)}
 .zones li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.25)}
-.zones li.me{color:#b9a9ff}
 .hosts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
 .hosts a{border:1.5px solid var(--paper);padding:16px;text-decoration:none;transition:background .15s,color .15s}
 .hosts a:hover{background:var(--violet);border-color:var(--violet)}
@@ -191,7 +190,7 @@ footer .fine{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:48px;padding-to
     <svg viewBox="0 0 20 32" aria-hidden="true"><path d="M10 0 0 16.3l10 5.9 10-5.9z"/><path d="M10 24.1 0 18.2 10 32l10-13.8z"/></svg>
     <span>Ethereum<br>2027</span>
   </a>
-  <span class="when"><span>Mon 4 Jan 2027</span><span class="violet">14:00 UTC</span></span>
+  <span class="when"><span>Mon 4 Jan 2027</span><span class="violet">9 AM ET · 3 PM CET · 7:30 PM IST</span></span>
   <nav aria-label="Sections">
     <a href="#agenda"><small>01</small>Panels</a>
     <a href="#speakers"><small>02</small>Speakers</a>
@@ -203,7 +202,7 @@ footer .fine{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:48px;padding-to
 <main id="main">
 <div class="hero" id="top">
   <aside class="hero-side">
-    <h2>Monday 4 January 2027<br>7:30 PM IST, 14:00 UTC<br>Free, live on X</h2>
+    <h2>Monday 4 January 2027<br>9 AM ET · 3 PM CET · 7:30 PM IST<br>Free, live on X</h2>
     <svg class="pix" data-pix="light" role="img" aria-label="Pixelated Ethereum diamond"></svg>
     <p class="q">What happened in 2026, who is doing what, and what ETH should be worth.</p>
   </aside>
@@ -237,7 +236,7 @@ footer .fine{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:48px;padding-to
       <p class="tag">January</p>
       <div class="days"><span>1</span><span>2</span><span>3</span><span class="on">4</span><span>5</span><span>6</span><span>7</span></div>
       <h3>Three panels,<br>one evening</h3>
-      <p class="tag" style="margin-top:18px">Where: X, @marilyn100x · 7:30 PM IST, 14:00 UTC</p>
+      <p class="tag" style="margin-top:18px">Where: X, @marilyn100x and @francescoswiss</p>
       <p class="tag">Organisers: Marilyn &amp; Francesco Andreoli</p>
     </div>
     <div class="stub">
@@ -248,7 +247,7 @@ footer .fine{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:48px;padding-to
   </div>
 
   <div class="four">
-    <div class="fill reveal"><h3>Free on X</h3><p>The event streams live on X from @marilyn100x. Anyone on X can watch. Registering is optional and gets you a reminder.</p></div>
+    <div class="fill reveal"><h3>Free on X</h3><p>The event streams live on X from @marilyn100x and @francescoswiss. Anyone on X can watch. Registering is optional and gets you a reminder.</p></div>
     <div class="reveal"><span class="tag">[ For ]</span><h3>Believers</h3><p>See how the EF, Ethlabs, Ethereum Institutional and EthSystems work together, and what each one owns in 2027.</p></div>
     <div class="reveal"><span class="tag">[ For ]</span><h3>Traders</h3><p>Hear the case for what ETH should be worth from the treasury companies and asset managers holding it.</p></div>
     <div class="reveal"><span class="tag">[ For ]</span><h3>New people</h3><p>Get clear reasons to believe in Ethereum: safe for the age of quantum computing and AI, and built to hold value.</p></div>
@@ -304,8 +303,8 @@ footer .fine{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:48px;padding-to
       <div class="live" data-live>Live now on X</div>
     </div>
     <div class="hosts">
-      <a href="https://x.com/marilyn100x" target="_blank" rel="noopener"><span class="tag">Main stream</span><b>@marilyn100x</b><span class="tag">Watch on X ↗</span></a>
-      <a href="https://x.com/francescoswiss" target="_blank" rel="noopener"><span class="tag">Co-host</span><b>@francescoswiss</b><span class="tag">Follow on X ↗</span></a>
+      <a href="https://x.com/marilyn100x" target="_blank" rel="noopener"><span class="tag">Live stream</span><b>@marilyn100x</b><span class="tag">Watch on X ↗</span></a>
+      <a href="https://x.com/francescoswiss" target="_blank" rel="noopener"><span class="tag">Live stream</span><b>@francescoswiss</b><span class="tag">Watch on X ↗</span></a>
     </div>
     <div class="btns" style="margin-top:20px">
       <a class="btn onviolet" data-gcal href="#" target="_blank" rel="noopener">Google Calendar</a>
@@ -313,7 +312,7 @@ footer .fine{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:48px;padding-to
     </div>
   </div>
   <div>
-    <p class="tag" style="margin-bottom:8px">Start time around the world</p>
+    <p class="tag" style="margin-bottom:8px">Start time, Monday 4 January</p>
     <ul class="zones" data-zones></ul>
   </div>
 </div></section>
@@ -348,7 +347,7 @@ footer .fine{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:48px;padding-to
 
 <section id="faq"><div class="wrap">
   <div class="head"><div><p class="tag violet">[ 06 ] FAQ</p><h2>Good to know</h2></div></div>
-  <details open><summary>How do I watch?</summary><p>The event streams live on X from @marilyn100x. Use the Watch on X button on this page. Register on Luma or add the event to your calendar so you get the link on the day.</p></details>
+  <details open><summary>How do I watch?</summary><p>The event streams live on X from @marilyn100x and @francescoswiss. Use the Watch on X buttons on this page. Register on Luma or add the event to your calendar so you get the link on the day.</p></details>
   <details><summary>Is it free?</summary><p>Yes. Anyone on X can watch the live stream. No ticket is needed, and registering on Luma is optional.</p></details>
   <details><summary>Do I have to register?</summary><p>No. Registering on Luma only gets you a reminder, the stream link and the replay by email.</p></details>
   <details><summary>Can I watch it later?</summary><p>The full stream stays on X after the event, and short clips of each panel follow in the days after.</p></details>
@@ -359,15 +358,15 @@ footer .fine{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:48px;padding-to
 <section id="contact"><div class="wrap">
   <div class="head"><div><p class="tag violet">[ 07 ] Organisers &amp; contact</p><h2>Talk to us</h2></div></div>
   <div class="org2">
-    <a href="https://x.com/marilyn100x" target="_blank" rel="noopener"><span class="tag">Organiser · Host stream</span><b>Marilyn</b><span class="tag">X, @marilyn100x ↗</span><span class="tag">marilyncryptic2@gmail.com</span></a>
-    <a href="https://x.com/francescoswiss" target="_blank" rel="noopener"><span class="tag">Co-organiser · Speakers, sponsors, registration</span><b>Francesco Andreoli</b><span class="tag">X, @francescoswiss ↗</span><span class="tag" data-fa-email hidden></span></a>
+    <a href="https://x.com/marilyn100x" target="_blank" rel="noopener"><span class="tag">Organiser · Live stream</span><b>Marilyn</b><span class="tag">X, @marilyn100x ↗</span><span class="tag">marilyncryptic2@gmail.com</span></a>
+    <a href="https://x.com/francescoswiss" target="_blank" rel="noopener"><span class="tag">Co-organiser · Live stream</span><b>Francesco Andreoli</b><span class="tag">X, @francescoswiss ↗</span><span class="tag" data-fa-email hidden></span></a>
   </div>
 </div></section>
 </main>
 
 <footer><div class="wrap">
   <div class="cols">
-    <div><h2>Ethereum<br>2027</h2><div class="btns" style="margin-top:24px"><a class="btn onviolet" data-luma href="#register">Register</a><a class="btn onviolet" href="https://x.com/marilyn100x" target="_blank" rel="noopener">Watch on X</a></div></div>
+    <div><h2>Ethereum<br>2027</h2><div class="btns" style="margin-top:24px"><a class="btn onviolet" data-luma href="#register">Register</a><a class="btn onviolet" href="https://x.com/marilyn100x" target="_blank" rel="noopener">Watch on X, @marilyn100x</a><a class="btn onviolet" href="https://x.com/francescoswiss" target="_blank" rel="noopener">Watch on X, @francescoswiss</a></div></div>
     <div><p class="tag">[ Contact ]</p><ul>
       <li><a href="https://x.com/marilyn100x" target="_blank" rel="noopener">X, @marilyn100x</a></li>
       <li><a href="https://x.com/francescoswiss" target="_blank" rel="noopener">X, @francescoswiss</a></li>
@@ -383,6 +382,7 @@ footer .fine{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:48px;padding-to
 const CONFIG = {
   lumaUrl: "",                      // TODO: paste the Luma event URL, e.g. "https://luma.com/ethereum2027"
   streamUrl: "https://x.com/marilyn100x", // swap for the X broadcast link once it exists
+  streamUrl2: "https://x.com/francescoswiss",
   francescoEmail: "",               // optional: shows in the contact card when set
   start: "2027-01-04T14:00:00Z",
   end:   "2027-01-04T16:45:00Z",
@@ -410,7 +410,7 @@ if (CONFIG.francescoEmail) $$("[data-fa-email]").forEach(e => { e.hidden = false
 
 // calendar
 const stamp = d => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
-const details = "Free online Ethereum conference. Three panels, live on X: " + CONFIG.streamUrl + "\nhttps://www.ethereum2027.com";
+const details = "Free online Ethereum conference. Three panels, live on X: " + CONFIG.streamUrl + " and " + CONFIG.streamUrl2 + "\nhttps://www.ethereum2027.com";
 const gcal = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Ethereum 2027") +
   "&dates=" + stamp(start) + "/" + stamp(end) + "&details=" + encodeURIComponent(details) + "&location=" + encodeURIComponent(CONFIG.streamUrl);
 $$("[data-gcal]").forEach(a => a.href = gcal);
@@ -443,14 +443,10 @@ function tick() {
 }
 tick(); setInterval(tick, 1000);
 
-// local time + zones
-const fmt = (tz, o) => new Intl.DateTimeFormat("en-GB", Object.assign({ hour: "numeric", minute: "2-digit", hour12: true, timeZone: tz }, o)).format(start);
-try {
-  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-  $$("[data-local]").forEach(e => e.textContent = "Your time: " + fmt(tz, { weekday: "long", day: "numeric", month: "long" }) + " (" + tz.replace(/_/g, " ") + ")");
-  const zones = [["Your time", tz, 1],["UTC","UTC"],["New York","America/New_York"],["São Paulo","America/Sao_Paulo"],["London","Europe/London"],["Berlin","Europe/Berlin"],["Lagos","Africa/Lagos"],["Dubai","Asia/Dubai"],["India (IST)","Asia/Kolkata"],["Singapore","Asia/Singapore"]];
-  $$("[data-zones]").forEach(ul => ul.innerHTML = zones.map(z => `<li${z[2] ? ' class="me"' : ""}><span>${z[0]}</span><span>${fmt(z[1], { weekday: "short" })}</span></li>`).join(""));
-} catch (e) {}
+// start time in the three headline zones
+const ZONES = [["ET","9:00 AM"],["CET","3:00 PM"],["IST","7:30 PM"]];
+$$("[data-local]").forEach(e => e.textContent = ZONES.map(z => z[1] + " " + z[0]).join(" · "));
+$$("[data-zones]").forEach(ul => ul.innerHTML = ZONES.map(z => `<li><span>${z[0]}</span><span>Mon ${z[1]}</span></li>`).join(""));
 
 // marquee
 $$("[data-marquee]").forEach(m => m.innerHTML = (TOPICS.map(t => `<span>${t}</span><i>◆</i>`).join("")).repeat(4));

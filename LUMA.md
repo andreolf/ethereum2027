@@ -2,9 +2,9 @@
 
 **Event name:** Ethereum 2027
 
-**Start:** Mon 4 Jan 2027, 14:00 UTC (7:30 PM IST, 9:00 AM New York, 3:00 PM Berlin)
+**Start:** Mon 4 Jan 2027, 9:00 AM ET / 3:00 PM CET / 7:30 PM IST (14:00 UTC)
 **End:** Mon 4 Jan 2027, 16:45 UTC
-**Location:** Virtual. Join link: https://x.com/marilyn100x (swap for the X broadcast link once scheduled)
+**Location:** Virtual. Join link: https://x.com/marilyn100x (Luma takes one join link; swap for the X broadcast link once scheduled). Second stream, named in the description: https://x.com/francescoswiss
 **Tickets:** Free, no approval, unlimited capacity
 **Hosts:** Marilyn, Francesco Andreoli
 **Cover:** luma-cover.png (1080x1080)
@@ -37,7 +37,12 @@ Barnabé Monnot (Ethlabs), Marius Smith (Ethereum Institutional), Mo Jalil (EthS
 
 **How to watch**
 
-The stream is live on X from @marilyn100x. Register here to get a reminder, the link on the day, and the replay and panel clips afterwards. No ticket is needed.
+The stream is live on X from both organisers:
+
+- https://x.com/marilyn100x
+- https://x.com/francescoswiss
+
+Register here to get a reminder, the link on the day, and the replay and panel clips afterwards. No ticket is needed.
 
 Ethereum 2027 is an independent, non-profit event organised by Marilyn (@marilyn100x) and Francesco Andreoli (@francescoswiss).
 
@@ -45,7 +50,7 @@ https://www.ethereum2027.com
 
 ## Short blurb (X post, calendar invite)
 
-Ethereum 2027: a free online conference, live on X. Three panels on what happened in 2026, who is doing what, and what ETH should be worth. Mon 4 Jan, 14:00 UTC.
+Ethereum 2027: a free online conference, live on X. Three panels on what happened in 2026, who is doing what, and what ETH should be worth. Mon 4 Jan, 9 AM ET / 3 PM CET / 7:30 PM IST.
 
 ## Optional registration questions
 
