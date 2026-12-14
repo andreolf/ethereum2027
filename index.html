@@ -600,6 +600,7 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
   .names{font-size:8vw}
   .fv{min-height:180px}
 }
+.sx{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}.sx:hover{opacity:.7}
 </style>
 </head>
 <body>
@@ -778,8 +779,8 @@ const SPEAKERS = [
   { id: 'mo-jalil', name: 'Mo Jalil', org: 'EthSystems', role: 'Speaker', panels: [1, 2] },
   { id: 'jason-chaskin', name: 'Jason Chaskin', org: 'Ethereum Foundation', role: 'Speaker', panels: [2], x: 'https://x.com/jchaskin22' },
   { id: 'david-walsh', name: 'David Walsh', org: 'Ethereum Institutional', role: 'Speaker', panels: [2] },
-  { id: 'binji', name: 'Binji', org: 'Ethlabs', role: 'Speaker', panels: [2] },
-  { id: 'william-mougayar', name: 'William Mougayar', org: '', role: 'Host', panels: [3] }
+  { id: 'binji', name: 'Binji', org: 'Ethlabs', role: 'Speaker', panels: [2], x: 'https://x.com/binji_x' },
+  { id: 'william-mougayar', name: 'William Mougayar', org: '', role: 'Host', panels: [3], x: 'https://x.com/wmougayar' }
 ];
 const SCHEDULE = [
   { kind: 'row', title: 'Welcome', ist: '7:30 to 7:35 PM' },
@@ -836,7 +837,7 @@ function tile(i) {
   const s = SPEAKERS[i];
   if (!s) return `<div class="vox" data-vox='{"text":"+","gain":0.6}'></div><figcaption class="lab b${i % 4}"><span>${num}</span><span>More speakers<small>Announced as they confirm</small></span></figcaption>`;
   const sub = (s.org ? s.org + ', ' : '') + (s.role === 'Host' ? 'host, ' : '') + panelsText(s.panels).toLowerCase();
-  return `<div class="ph"><img src="${photo(s)}" alt="${s.name}" loading="lazy" decoding="async"></div><figcaption class="lab b${i % 4}"><span>${num}</span><span>${s.name}<small>${sub.charAt(0).toUpperCase() + sub.slice(1)}</small></span></figcaption>`;
+  return `<div class="ph"><img src="${photo(s)}" alt="${s.name}" loading="lazy" decoding="async"></div><figcaption class="lab b${i % 4}"><span>${num}</span><span>${s.x ? `<a class="sx" href="${s.x}" target="_blank" rel="noopener" aria-label="${s.name} on X">${s.name} ↗</a>` : s.name}<small>${sub.charAt(0).toUpperCase() + sub.slice(1)}</small></span></figcaption>`;
 }
 $$('.hero .sp').forEach(f => { f.innerHTML = tile(+f.dataset.i); });
 const spg = $('#spg');
