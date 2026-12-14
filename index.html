@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ethereum 2027 | Free online conference, Monday 4 January 2027</title>
+<meta name="description" content="A free online Ethereum conference. Three panels with the people building Ethereum cover what happened in 2026, who is doing what, and what ETH should be worth. Monday 4 January 2027, 14:00 UTC, live on X.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ethereum 2027">
+<meta property="og:description" content="Three panels, one evening. Monday 4 January 2027, 14:00 UTC. Free, live on X.">
+<meta property="og:image" content="https://www.ethereum2027.com/og.png">
+<meta property="og:url" content="https://www.ethereum2027.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marilyn100x">
+<meta name="twitter:creator" content="@francescoswiss">
+<meta name="theme-color" content="#6a4cff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=Archivo+Black&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Event","name":"Ethereum 2027","startDate":"2027-01-04T14:00:00Z","endDate":"2027-01-04T16:45:00Z","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","isAccessibleForFree":true,"location":{"@type":"VirtualLocation","url":"https://x.com/marilyn100x"},"description":"A free online Ethereum conference. Three panels on what happened in 2026, who is doing what, and what ETH should be worth.","organizer":[{"@type":"Person","name":"Marilyn","url":"https://x.com/marilyn100x"},{"@type":"Person","name":"Francesco Andreoli","url":"https://x.com/francescoswiss"}]}
+</script>
+<style>
+:root{
+  --paper:#f3f2ee; --ink:#0d0b14; --violet:#6a4cff; --violet-ink:#4a2fe0; --line:#0d0b14;
+  --display:"Archivo Black","Archivo","Arial Narrow",Arial,sans-serif;
+  --sans:"Archivo","Arial Narrow",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --bar:60px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 12px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3,p{margin:0}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.04em;font-size:12px}
+.tag{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.violet{color:var(--violet)}
+.wrap{padding:0 24px;max-width:1440px;margin:0 auto}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--ink);color:#fff;padding:10px 14px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:50;height:var(--bar);display:flex;align-items:stretch;background:var(--paper);border-bottom:1.5px solid var(--line);font-weight:700;text-transform:uppercase;font-size:12px;line-height:1.2}
+.bar>*{display:flex;align-items:center;padding:0 20px;border-right:1.5px solid var(--line);text-decoration:none}
+.bar .brand{gap:10px}
+.bar .brand svg{width:20px;height:32px}
+.bar .when{flex-direction:column;align-items:flex-end;justify-content:center;margin-left:auto;border-left:1.5px solid var(--line)}
+.bar nav{display:flex;padding:0;border:0}
+.bar nav a{display:flex;flex-direction:column;justify-content:center;padding:0 22px;border-right:1.5px solid var(--line);text-decoration:none;min-width:120px;transition:background .15s,color .15s}
+.bar nav a small{font-size:9px;font-weight:500;opacity:.7}
+.bar nav a:hover{background:var(--ink);color:var(--paper)}
+.bar .cta{background:var(--violet);color:#fff;border-right:0;padding:0 26px}
+.bar .cta:hover{background:var(--ink)}
+@media(max-width:900px){.bar nav,.bar .when{display:none}.bar .cta{margin-left:auto}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;padding:14px 22px;border:1.5px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;transition:transform .12s,background .15s,color .15s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--violet);border-color:var(--violet);color:#fff}
+.btn.primary:hover{background:var(--ink);border-color:var(--ink)}
+.btn.onviolet{border-color:#fff;color:#fff}.btn.onviolet:hover{background:#fff;color:var(--violet)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,2.1fr);border-bottom:1.5px solid var(--line);min-height:calc(100vh - var(--bar))}
+.hero-side{background:var(--violet);color:#fff;padding:28px 24px;display:flex;flex-direction:column;gap:22px;position:relative;overflow:hidden}
+.hero-side .pix{width:78%;max-width:300px;margin:6px auto 0}
+.hero-side h2{font-family:var(--sans);font-weight:800;font-size:15px;text-transform:uppercase;line-height:1.3}
+.hero-side .q{font-family:var(--display);text-transform:uppercase;font-size:clamp(20px,2vw,28px);line-height:1.05;margin-top:auto}
+.hero-main{padding:clamp(28px,5vw,72px) clamp(24px,5vw,72px);display:flex;flex-direction:column;justify-content:center;gap:22px;position:relative}
+.hero-main .toprow{display:flex;justify-content:space-between;align-items:center;gap:16px}.hero-main .mark{font-family:var(--display);font-size:clamp(24px,3vw,44px);color:var(--violet);line-height:1}
+h1{font-family:var(--display);font-size:clamp(44px,8.2vw,150px);line-height:.86;text-transform:uppercase;letter-spacing:-.02em}
+.hero-main .lede{font-weight:700;font-size:clamp(17px,1.6vw,22px);max-width:34em;line-height:1.3}
+.count{display:flex;gap:6px;align-items:stretch;flex-wrap:wrap}
+.count div{background:var(--ink);color:var(--paper);padding:10px 14px;min-width:78px}
+.count b{display:block;font-family:var(--display);font-size:34px;line-height:1;font-variant-numeric:tabular-nums}
+.count span{font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.08em;opacity:.75}
+.count .live{background:var(--violet);display:none;align-items:center;font-family:var(--display);font-size:24px;text-transform:uppercase}
+.local{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+@media(max-width:820px){h1{font-size:13.2vw}.hero{grid-template-columns:1fr;min-height:0}.hero-side{order:2}.hero-side .pix{max-width:180px}}
+
+/* marquee */
+.marquee{overflow:hidden;background:var(--ink);color:var(--paper);border-bottom:1.5px solid var(--line);padding:14px 0;white-space:nowrap}
+.marquee div{display:inline-block;animation:slide 38s linear infinite;font-family:var(--display);text-transform:uppercase;font-size:20px}
+.marquee span{margin:0 22px}.marquee i{color:var(--violet);font-style:normal}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(56px,8vw,112px) 0;border-bottom:1.5px solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.head h2{font-family:var(--display);font-size:clamp(40px,6.5vw,96px);line-height:.9;text-transform:uppercase;letter-spacing:-.015em}
+.big{font-family:var(--display);font-size:clamp(30px,4.6vw,68px);line-height:.98;text-transform:uppercase;letter-spacing:-.01em;max-width:18em}
+
+/* ticket */
+.ticket{display:grid;grid-template-columns:1.6fr 1fr;border:1.5px solid var(--line);margin-top:48px;background:#fff}
+.ticket>div{padding:28px}
+.ticket .stub{background:var(--violet);color:#fff;border-left:1.5px dashed #fff;display:flex;flex-direction:column;gap:10px;justify-content:space-between}
+.ticket .row{display:flex;justify-content:space-between;gap:16px;border-bottom:1.5px solid var(--line);padding-bottom:12px;margin-bottom:16px;font-weight:800;text-transform:uppercase;font-size:13px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);border:1.5px solid var(--line);margin:8px 0 22px;font-weight:700;font-size:13px;text-align:center}
+.days span{padding:8px 0;border-right:1.5px solid var(--line)}.days span:last-child{border:0}
+.days .on{background:var(--violet);color:#fff}
+.ticket h3{font-family:var(--display);font-size:clamp(34px,5vw,72px);line-height:.9;text-transform:uppercase;color:var(--violet)}
+.ticket .stub h3{color:#fff;font-size:clamp(30px,3.4vw,48px)}
+@media(max-width:760px){.ticket{grid-template-columns:1fr}.ticket .stub{border-left:0;border-top:1.5px dashed #fff}}
+
+/* cards */
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px}
+.four>div{border-top:1.5px solid var(--line);padding-top:16px}
+.four h3{font-family:var(--display);text-transform:uppercase;font-size:26px;margin:14px 0 8px}
+.four p{font-family:var(--mono);font-size:13px;text-transform:uppercase;line-height:1.5}
+.four .fill{background:var(--violet);color:#fff;border:0;padding:18px}
+.four .fill h3{margin-top:0}
+@media(max-width:900px){.four{grid-template-columns:1fr 1fr}}@media(max-width:520px){.four{grid-template-columns:1fr}}
+
+/* agenda */
+.slot{display:grid;grid-template-columns:minmax(200px,1fr) 3fr;gap:24px;padding:28px 0;border-top:1.5px solid var(--line)}
+.slot .t b{display:block;font-family:var(--display);font-size:clamp(26px,3vw,40px);line-height:1;margin:8px 0 4px}
+.slot h3{font-family:var(--display);text-transform:uppercase;color:var(--violet);font-size:clamp(22px,2.8vw,38px);line-height:1}
+.slot p{font-family:var(--mono);text-transform:uppercase;font-size:13px;margin:12px 0 16px;max-width:60em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700;font-size:12px;text-transform:uppercase}
+.chips .host{background:var(--ink);color:var(--paper)}.chips .tba{border-style:dashed;opacity:.65}
+.minor{display:flex;justify-content:space-between;padding:12px 0;border-top:1.5px solid var(--violet);color:var(--violet)}
+@media(max-width:700px){.slot{grid-template-columns:1fr;gap:10px}}
+
+/* speakers */
+.spk{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1.5px solid var(--line);border-left:1.5px solid var(--line)}
+.spk article{border-right:1.5px solid var(--line);border-bottom:1.5px solid var(--line);display:flex;flex-direction:column}
+.spk .ph{aspect-ratio:1/1;background:var(--ink);color:var(--paper);position:relative;overflow:hidden;display:grid;place-items:center;font-family:var(--display);font-size:clamp(48px,7vw,96px)}
+.spk article:nth-child(even) .ph{background:var(--violet)}
+.spk .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .3s,transform .4s}
+.spk article:hover .ph img{filter:none;transform:scale(1.03)}
+.spk .meta{padding:14px 16px 18px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.spk .n{font-family:var(--mono);font-size:12px}
+.spk h3{font-weight:800;text-transform:uppercase;font-size:16px}
+.spk .org{grid-column:2;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.spk .more .ph{background:transparent;color:var(--violet);border-bottom:1.5px dashed var(--line)}
+@media(max-width:900px){.spk{grid-template-columns:1fr 1fr}}
+
+/* watch / register */
+.dark{background:var(--ink);color:var(--paper)}
+.dark .count div{background:var(--paper);color:var(--ink)}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.zones{list-style:none;padding:0;margin:0;font-family:var(--mono);text-transform:uppercase;font-size:13px}
+.zones li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.zones li.me{color:#b9a9ff}
+.hosts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.hosts a{border:1.5px solid var(--paper);padding:16px;text-decoration:none;transition:background .15s,color .15s}
+.hosts a:hover{background:var(--violet);border-color:var(--violet)}
+.hosts b{display:block;font-family:var(--display);font-size:20px;text-transform:uppercase}
+.reg{background:var(--violet);color:#fff}
+.reg ul{font-family:var(--mono);text-transform:uppercase;font-size:13px;padding-left:18px;margin:0;line-height:1.9}
+
+/* faq */
+details{border-top:1.5px solid var(--line);padding:18px 0}
+details:last-of-type{border-bottom:1.5px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-family:var(--display);text-transform:uppercase;font-size:clamp(18px,2.2vw,28px)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--violet)}details[open] summary::after{content:"–"}
+details p{font-family:var(--mono);text-transform:uppercase;font-size:13px;margin-top:12px;max-width:62em}
+
+/* organisers + footer */
+.org2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.org2 a{border:1.5px solid var(--line);padding:24px;text-decoration:none;background:#fff;display:flex;flex-direction:column;gap:6px;transition:background .15s,color .15s}
+.org2 a:hover{background:var(--violet);color:#fff}
+.org2 b{font-family:var(--display);font-size:clamp(26px,3.2vw,44px);text-transform:uppercase;line-height:1}
+@media(max-width:640px){.org2,.hosts{grid-template-columns:1fr}}
+footer{background:var(--ink);color:var(--paper);padding:56px 0 28px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+footer h2{font-family:var(--display);font-size:clamp(44px,8vw,120px);line-height:.86;text-transform:uppercase}
+footer ul{list-style:none;padding:0;margin:10px 0 0;font-weight:700;text-transform:uppercase;font-size:13px;line-height:2}
+footer a{text-decoration:none}footer a:hover{color:#b9a9ff}
+footer .fine{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:48px;padding-top:18px;border-top:1px solid rgba(255,255,255,.25);opacity:.8}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="Ethereum 2027, back to top">
+    <svg viewBox="0 0 20 32" aria-hidden="true"><path d="M10 0 0 16.3l10 5.9 10-5.9z"/><path d="M10 24.1 0 18.2 10 32l10-13.8z"/></svg>
+    <span>Ethereum<br>2027</span>
+  </a>
+  <span class="when"><span>Mon 4 Jan 2027</span><span class="violet">14:00 UTC</span></span>
+  <nav aria-label="Sections">
+    <a href="#agenda"><small>01</small>Panels</a>
+    <a href="#speakers"><small>02</small>Speakers</a>
+    <a href="#watch"><small>03</small>Watch</a>
+  </nav>
+  <a class="cta" data-luma href="#register">Register</a>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <aside class="hero-side">
+    <h2>Monday 4 January 2027<br>7:30 PM IST, 14:00 UTC<br>Free, live on X</h2>
+    <svg class="pix" data-pix="light" role="img" aria-label="Pixelated Ethereum diamond"></svg>
+    <p class="q">What happened in 2026, who is doing what, and what ETH should be worth.</p>
+  </aside>
+  <div class="hero-main">
+    <div class="toprow"><p class="tag violet">[ Free online conference ]</p><span class="mark" aria-hidden="true">(©27)</span></div>
+    <h1>Ethereum<br>2027</h1>
+    <p class="lede">Three panels with the people building Ethereum cover what happened in 2026, who is doing what, and what ETH should be worth.</p>
+    <p class="tag">For anyone who holds or trades ETH, or is new to Ethereum.</p>
+    <div class="count" data-count aria-live="off">
+      <div><b data-d>--</b><span>Days</span></div><div><b data-h>--</b><span>Hours</span></div><div><b data-m>--</b><span>Min</span></div><div><b data-s>--</b><span>Sec</span></div>
+      <div class="live" data-live>Live now on X</div>
+    </div>
+    <p class="local" data-local></p>
+    <div class="btns">
+      <a class="btn primary" data-luma href="#register">Register on Luma</a>
+      <a class="btn" data-x href="https://x.com/marilyn100x" target="_blank" rel="noopener">Watch live on X</a>
+      <a class="btn" data-gcal href="#" target="_blank" rel="noopener">Add to calendar</a>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div data-marquee></div></div>
+
+<section id="about"><div class="wrap">
+  <p class="tag violet">[ 01 ] What it is</p>
+  <p class="big reveal" style="margin-top:18px">Ethereum changed more in 2026 than most holders could follow. Ethereum 2027 puts the people behind those changes on one stage for <span class="violet">(one evening)</span>.</p>
+
+  <div class="ticket reveal">
+    <div>
+      <div class="row"><span>Ethereum 2027</span><span>2027-Jan · Season 01</span></div>
+      <p class="tag">January</p>
+      <div class="days"><span>1</span><span>2</span><span>3</span><span class="on">4</span><span>5</span><span>6</span><span>7</span></div>
+      <h3>Three panels,<br>one evening</h3>
+      <p class="tag" style="margin-top:18px">Where: X, @marilyn100x · 7:30 PM IST, 14:00 UTC</p>
+      <p class="tag">Organisers: Marilyn &amp; Francesco Andreoli</p>
+    </div>
+    <div class="stub">
+      <p class="tag">[ Price ]</p>
+      <h3>Free to watch</h3>
+      <p class="tag">07 names confirmed. Register on Luma for a reminder, or just show up on X.</p>
+    </div>
+  </div>
+
+  <div class="four">
+    <div class="fill reveal"><h3>Free on X</h3><p>The event streams live on X from @marilyn100x. Anyone on X can watch. Registering is optional and gets you a reminder.</p></div>
+    <div class="reveal"><span class="tag">[ For ]</span><h3>Believers</h3><p>See how the EF, Ethlabs, Ethereum Institutional and EthSystems work together, and what each one owns in 2027.</p></div>
+    <div class="reveal"><span class="tag">[ For ]</span><h3>Traders</h3><p>Hear the case for what ETH should be worth from the treasury companies and asset managers holding it.</p></div>
+    <div class="reveal"><span class="tag">[ For ]</span><h3>New people</h3><p>Get clear reasons to believe in Ethereum: safe for the age of quantum computing and AI, and built to hold value.</p></div>
+  </div>
+</div></section>
+
+<section id="agenda"><div class="wrap">
+  <div class="head">
+    <div><p class="tag">[ Agenda ]</p><h2 class="violet">04 Jan</h2></div>
+    <p style="font-weight:800;text-transform:uppercase;font-size:13px;text-align:right">Monday<br>7:30 to 10:15 PM IST<br>14:00 to 16:45 UTC</p>
+  </div>
+  <div class="minor mono"><span>Welcome</span><span>7:30 to 7:35 PM IST</span></div>
+
+  <div class="slot reveal">
+    <div class="t"><span class="tag violet">[ Panel 01 ] 45 min</span><b>7:35–8:20 PM IST</b><span class="tag">14:05 to 14:50 UTC</span></div>
+    <div><h3>2026 in review and what to expect from Ethereum in 2027</h3>
+      <p>What changed on Ethereum this year, what ships next, and how the roadmap moves toward quantum safety and the AI era.</p>
+      <ul class="chips"><li class="tba">Host to be announced</li><li>Barnabé Monnot</li><li>Marius Smith</li><li>Mo Jalil</li><li class="tba">More to be announced</li></ul></div>
+  </div>
+  <div class="minor mono"><span>Break</span><span>10 min</span></div>
+
+  <div class="slot reveal">
+    <div class="t"><span class="tag violet">[ Panel 02 ] 45 min</span><b>8:30–9:15 PM IST</b><span class="tag">15:00 to 15:45 UTC</span></div>
+    <div><h3>Who is doing what: EF, Ethlabs, Ethereum Institutional and EthSystems</h3>
+      <p>Four organisations now share the work of building Ethereum. Each explains what it owns, how they work together and what to follow in 2027.</p>
+      <ul class="chips"><li class="tba">Host to be announced</li><li>Jason Chaskin</li><li>David Walsh</li><li>Mo Jalil</li><li>Binji</li></ul></div>
+  </div>
+  <div class="minor mono"><span>Break</span><span>10 min</span></div>
+
+  <div class="slot reveal">
+    <div class="t"><span class="tag violet">[ Panel 03 ] 45 min</span><b>9:25–10:10 PM IST</b><span class="tag">15:55 to 16:40 UTC</span></div>
+    <div><h3>What should ETH be worth, and why?</h3>
+      <p>Treasury companies, asset managers and long-term builders lay out the case for ETH as a store of value.</p>
+      <ul class="chips"><li class="host">Host: William Mougayar</li><li class="tba">Speakers to be announced</li></ul></div>
+  </div>
+  <div class="minor mono" style="border-bottom:1.5px solid var(--violet)"><span>Closing</span><span>10:10 to 10:15 PM IST</span></div>
+</div></section>
+
+<section id="speakers"><div class="wrap">
+  <div class="head">
+    <div><p class="tag violet">[ 02 ] Speakers</p><h2>Who is on stage</h2></div>
+    <p class="mono" style="max-width:36em">Speakers from the Ethereum Foundation, Ethlabs, Ethereum Institutional, EthSystems and leading ETH holders are announced here as they confirm. Follow <a href="https://x.com/marilyn100x" target="_blank" rel="noopener">@marilyn100x</a> and <a href="https://x.com/francescoswiss" target="_blank" rel="noopener">@francescoswiss</a> on X for the lineup.</p>
+  </div>
+  <div class="spk" data-speakers></div>
+</div></section>
+
+<section id="watch" class="dark"><div class="wrap two">
+  <div>
+    <p class="tag" style="color:#b9a9ff">[ 03 ] Live on X</p>
+    <h2 class="big" style="margin:16px 0 28px">Counting down to day one</h2>
+    <div class="count" data-count>
+      <div><b data-d>--</b><span>Days</span></div><div><b data-h>--</b><span>Hours</span></div><div><b data-m>--</b><span>Min</span></div><div><b data-s>--</b><span>Sec</span></div>
+      <div class="live" data-live>Live now on X</div>
+    </div>
+    <div class="hosts">
+      <a href="https://x.com/marilyn100x" target="_blank" rel="noopener"><span class="tag">Main stream</span><b>@marilyn100x</b><span class="tag">Watch on X ↗</span></a>
+      <a href="https://x.com/francescoswiss" target="_blank" rel="noopener"><span class="tag">Co-host</span><b>@francescoswiss</b><span class="tag">Follow on X ↗</span></a>
+    </div>
+    <div class="btns" style="margin-top:20px">
+      <a class="btn onviolet" data-gcal href="#" target="_blank" rel="noopener">Google Calendar</a>
+      <button class="btn onviolet" data-ics type="button">Apple / Outlook (.ics)</button>
+    </div>
+  </div>
+  <div>
+    <p class="tag" style="margin-bottom:8px">Start time around the world</p>
+    <ul class="zones" data-zones></ul>
+  </div>
+</div></section>
+
+<section id="register" class="reg"><div class="wrap two">
+  <div>
+    <p class="tag">[ 04 ] Register</p>
+    <h2 class="big" style="margin:16px 0 20px">Free. Get the link and a reminder.</h2>
+    <a class="btn onviolet" data-luma href="#register" style="font-size:15px;padding:18px 28px">Register on Luma ↗</a>
+  </div>
+  <ul>
+    <li>A reminder before we go live</li>
+    <li>The stream link on the day</li>
+    <li>The replay and panel clips afterwards</li>
+    <li>No ticket needed. You can also just open X at 14:00 UTC.</li>
+  </ul>
+</div></section>
+
+<section id="sponsors"><div class="wrap two">
+  <div>
+    <p class="tag violet">[ 05 ] Sponsors</p>
+    <h2 class="big" style="margin:16px 0 20px">Help Ethereum 2027 reach more people</h2>
+    <p style="font-weight:700;font-size:18px;max-width:30em">Ethereum 2027 is a non-profit event. Sponsor funds pay for distribution, so the conversation reaches people beyond the live stream.</p>
+    <div class="btns" style="margin-top:24px"><a class="btn primary" data-sponsor href="mailto:marilyncryptic2@gmail.com?subject=Sponsoring%20Ethereum%202027">Become a sponsor</a><a class="btn" href="https://x.com/francescoswiss" target="_blank" rel="noopener">DM Francesco on X</a></div>
+  </div>
+  <div>
+    <p class="tag">Your funds pay for</p>
+    <div class="slot" style="grid-template-columns:auto 1fr;padding:18px 0;margin-top:10px"><span class="tag violet">01</span><h3 style="color:var(--ink)">Short clips of every panel</h3></div>
+    <div class="slot" style="grid-template-columns:auto 1fr;padding:18px 0;border-bottom:1.5px solid var(--line)"><span class="tag violet">02</span><h3 style="color:var(--ink)">A creator campaign on X</h3></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="head"><div><p class="tag violet">[ 06 ] FAQ</p><h2>Good to know</h2></div></div>
+  <details open><summary>How do I watch?</summary><p>The event streams live on X from @marilyn100x. Use the Watch on X button on this page. Register on Luma or add the event to your calendar so you get the link on the day.</p></details>
+  <details><summary>Is it free?</summary><p>Yes. Anyone on X can watch the live stream. No ticket is needed, and registering on Luma is optional.</p></details>
+  <details><summary>Do I have to register?</summary><p>No. Registering on Luma only gets you a reminder, the stream link and the replay by email.</p></details>
+  <details><summary>Can I watch it later?</summary><p>The full stream stays on X after the event, and short clips of each panel follow in the days after.</p></details>
+  <details><summary>Who organises it?</summary><p>Ethereum 2027 is an independent, non-profit event organised by Marilyn (@marilyn100x) and Francesco Andreoli (@francescoswiss).</p></details>
+  <details><summary>How do I speak or sponsor?</summary><p>Message either organiser on X, or use the email in the contact section below.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="head"><div><p class="tag violet">[ 07 ] Organisers &amp; contact</p><h2>Talk to us</h2></div></div>
+  <div class="org2">
+    <a href="https://x.com/marilyn100x" target="_blank" rel="noopener"><span class="tag">Organiser · Host stream</span><b>Marilyn</b><span class="tag">X, @marilyn100x ↗</span><span class="tag">marilyncryptic2@gmail.com</span></a>
+    <a href="https://x.com/francescoswiss" target="_blank" rel="noopener"><span class="tag">Co-organiser · Speakers, sponsors, registration</span><b>Francesco Andreoli</b><span class="tag">X, @francescoswiss ↗</span><span class="tag" data-fa-email hidden></span></a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><h2>Ethereum<br>2027</h2><div class="btns" style="margin-top:24px"><a class="btn onviolet" data-luma href="#register">Register</a><a class="btn onviolet" href="https://x.com/marilyn100x" target="_blank" rel="noopener">Watch on X</a></div></div>
+    <div><p class="tag">[ Contact ]</p><ul>
+      <li><a href="https://x.com/marilyn100x" target="_blank" rel="noopener">X, @marilyn100x</a></li>
+      <li><a href="https://x.com/francescoswiss" target="_blank" rel="noopener">X, @francescoswiss</a></li>
+      <li><a href="mailto:marilyncryptic2@gmail.com" style="text-transform:none">marilyncryptic2@gmail.com</a></li></ul></div>
+    <div><p class="tag">[ Site index ]</p><ul>
+      <li><a href="#about">About</a></li><li><a href="#agenda">Panels</a></li><li><a href="#speakers">Speakers</a></li><li><a href="#watch">Watch live</a></li><li><a href="#register">Register</a></li><li><a href="#sponsors">Sponsors</a></li><li><a href="#faq">FAQ</a></li><li><a href="#top">Back to top ↑</a></li></ul></div>
+  </div>
+  <div class="fine mono"><span>[ Ethereum 2027 ]</span><span>[ Monday 4 January 2027, 14:00 UTC ]</span><span>[ Live on X ]</span><span>[ Independent, non-profit event ]</span></div>
+</div></footer>
+
+<script>
+/* ---------- EDIT HERE ---------- */
+const CONFIG = {
+  lumaUrl: "",                      // TODO: paste the Luma event URL, e.g. "https://luma.com/ethereum2027"
+  streamUrl: "https://x.com/marilyn100x", // swap for the X broadcast link once it exists
+  francescoEmail: "",               // optional: shows in the contact card when set
+  start: "2027-01-04T14:00:00Z",
+  end:   "2027-01-04T16:45:00Z",
+};
+// Put photos in /images using these file names. Missing photos fall back to initials.
+const SPEAKERS = [
+  ["Barnabé Monnot","Ethlabs, Panel 1","barnabe-monnot.jpg"],
+  ["Marius Smith","Ethereum Institutional, Panel 1","marius-smith.jpg"],
+  ["Mo Jalil","EthSystems, Panel 1 and 2","mo-jalil.jpg"],
+  ["Jason Chaskin","Ethereum Foundation, Panel 2","jason-chaskin.jpg"],
+  ["David Walsh","Ethereum Institutional, Panel 2","david-walsh.jpg"],
+  ["Binji","Ethlabs, Panel 2","binji.jpg"],
+  ["William Mougayar","Host, Panel 3","william-mougayar.jpg"],
+];
+const TOPICS = ["Glamsterdam","Quantum safety","AI agents","Staking ETFs","Hegotá","Who builds Ethereum","What ETH is worth","Live on X"];
+/* -------------------------------- */
+
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const start = new Date(CONFIG.start), end = new Date(CONFIG.end);
+
+// links
+$$("[data-luma]").forEach(a => { if (CONFIG.lumaUrl) { a.href = CONFIG.lumaUrl; a.target = "_blank"; a.rel = "noopener"; } });
+$$("[data-x]").forEach(a => a.href = CONFIG.streamUrl);
+if (CONFIG.francescoEmail) $$("[data-fa-email]").forEach(e => { e.hidden = false; e.textContent = CONFIG.francescoEmail; });
+
+// calendar
+const stamp = d => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
+const details = "Free online Ethereum conference. Three panels, live on X: " + CONFIG.streamUrl + "\nhttps://www.ethereum2027.com";
+const gcal = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Ethereum 2027") +
+  "&dates=" + stamp(start) + "/" + stamp(end) + "&details=" + encodeURIComponent(details) + "&location=" + encodeURIComponent(CONFIG.streamUrl);
+$$("[data-gcal]").forEach(a => a.href = gcal);
+$$("[data-ics]").forEach(b => b.addEventListener("click", () => {
+  const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Ethereum 2027//EN","BEGIN:VEVENT","UID:ethereum2027@ethereum2027.com",
+    "DTSTAMP:" + stamp(new Date()),"DTSTART:" + stamp(start),"DTEND:" + stamp(end),"SUMMARY:Ethereum 2027",
+    "DESCRIPTION:" + details.replace(/\n/g, "\\n"),"LOCATION:" + CONFIG.streamUrl,"URL:https://www.ethereum2027.com",
+    "BEGIN:VALARM","TRIGGER:-PT15M","ACTION:DISPLAY","DESCRIPTION:Ethereum 2027 starts in 15 minutes","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
+  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([ics], { type: "text/calendar" })), download: "ethereum-2027.ics" });
+  a.click(); URL.revokeObjectURL(a.href);
+}));
+
+// countdown
+const pad = n => String(n).padStart(2, "0");
+function tick() {
+  const now = Date.now(), left = start - now;
+  $$("[data-count]").forEach(c => {
+    const live = c.querySelector("[data-live]"), boxes = $$("div:not([data-live])", c);
+    if (left <= 0) {
+      boxes.forEach(b => b.style.display = "none"); live.style.display = "flex";
+      live.textContent = now < end ? "Live now on X" : "Replay on X";
+    } else {
+      const s = Math.floor(left / 1000);
+      c.querySelector("[data-d]").textContent = pad(Math.floor(s / 86400));
+      c.querySelector("[data-h]").textContent = pad(Math.floor(s % 86400 / 3600));
+      c.querySelector("[data-m]").textContent = pad(Math.floor(s % 3600 / 60));
+      c.querySelector("[data-s]").textContent = pad(s % 60);
+    }
+  });
+}
+tick(); setInterval(tick, 1000);
+
+// local time + zones
+const fmt = (tz, o) => new Intl.DateTimeFormat("en-GB", Object.assign({ hour: "numeric", minute: "2-digit", hour12: true, timeZone: tz }, o)).format(start);
+try {
+  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  $$("[data-local]").forEach(e => e.textContent = "Your time: " + fmt(tz, { weekday: "long", day: "numeric", month: "long" }) + " (" + tz.replace(/_/g, " ") + ")");
+  const zones = [["Your time", tz, 1],["UTC","UTC"],["New York","America/New_York"],["São Paulo","America/Sao_Paulo"],["London","Europe/London"],["Berlin","Europe/Berlin"],["Lagos","Africa/Lagos"],["Dubai","Asia/Dubai"],["India (IST)","Asia/Kolkata"],["Singapore","Asia/Singapore"]];
+  $$("[data-zones]").forEach(ul => ul.innerHTML = zones.map(z => `<li${z[2] ? ' class="me"' : ""}><span>${z[0]}</span><span>${fmt(z[1], { weekday: "short" })}</span></li>`).join(""));
+} catch (e) {}
+
+// marquee
+$$("[data-marquee]").forEach(m => m.innerHTML = (TOPICS.map(t => `<span>${t}</span><i>◆</i>`).join("")).repeat(4));
+
+// speakers
+const initials = n => n.split(" ").map(w => w[0]).join("").slice(0, 2);
+$$("[data-speakers]").forEach(g => {
+  g.innerHTML = SPEAKERS.map((s, i) => `<article class="reveal"><div class="ph"><span aria-hidden="true">${initials(s[0])}</span><img src="images/${s[2]}" alt="${s[0]}" loading="lazy" onerror="this.remove()"></div><div class="meta"><span class="n">${pad(i + 1)}</span><h3>${s[0]}</h3><span class="org">${s[1]}</span></div></article>`).join("") +
+    `<article class="more reveal"><div class="ph"><span aria-hidden="true">+</span></div><div class="meta"><span class="n">${pad(SPEAKERS.length + 1)}</span><h3>More speakers</h3><span class="org">Announced as they confirm</span></div></article>`;
+});
+
+// pixel diamond
+function inPoly(x, y, p) { let c = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) { const [xi, yi] = p[i], [xj, yj] = p[j]; if ((yi > y) != (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; }
+$$("[data-pix]").forEach(svg => {
+  const C = 17, R = 27, top = [[.5,0],[1,.51],[.5,.69],[0,.51]], bot = [[0,.58],[.5,.77],[1,.58],[.5,1]];
+  const light = svg.dataset.pix === "light"; let out = "";
+  for (let r = 0; r < R; r++) for (let c = 0; c < C; c++) {
+    const x = (c + .5) / C, y = (r + .5) / R;
+    if (inPoly(x, y, top) || inPoly(x, y, bot)) out += `<rect x="${c + .1}" y="${r + .1}" width=".8" height=".8" rx=".18" fill="${x < .5 ? (light ? "#fff" : "#6a4cff") : "#0d0b14"}"/>`;
+  }
+  svg.setAttribute("viewBox", `0 0 ${C} ${R}`); svg.innerHTML = out;
+});
+
+// reveal
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+$$(".reveal").forEach(e => io.observe(e));
+</script>
+</body>
+</html>
