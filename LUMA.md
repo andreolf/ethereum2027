@@ -9,7 +9,7 @@
 **Hosts:** Marilyn, Francesco Andreoli
 **Cover:** luma-cover.png (1080x1080)
 **Theme colour:** #6a4cff
-**Suggested URL:** luma.com/ethereum2027
+**Event URL:** https://luma.com/morz5rj7
 
 ## Description
 
