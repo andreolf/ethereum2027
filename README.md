@@ -4,12 +4,10 @@ Static one-page site for Ethereum 2027 (Mon 4 Jan 2027, 14:00 UTC, live on X). N
 
 ## Edit
 
-Everything that changes lives in the `CONFIG`, `SPEAKERS` and `TOPICS` blocks at the bottom of `index.html`.
+This is the live ethereum2027.com page with small edits. Data (speakers, agenda, FAQ, links) lives in the constants at the top of the last `<script>` in `index.html`.
 
-- `CONFIG.lumaUrl`: paste the Luma event URL. Until it is set, Register buttons scroll to the Register section.
-- `CONFIG.streamUrl`: swap for the X broadcast link once it is scheduled.
-- `CONFIG.francescoEmail`: optional, shows in the contact card.
-- Speaker photos go in `images/` with the file names listed in `SPEAKERS` (square, 800px or larger). Missing photos show initials.
+- `LUMA`: paste the Luma event URL. Register buttons stay hidden until it is set.
+- Speaker photos go in `images/` as `<speaker id>.jpg`, the same files the live site uses.
 
 ## Files
 
