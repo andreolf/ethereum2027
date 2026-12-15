@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support Ethereum 2027</title>
+<meta name="description" content="Our mission: open education on quantum-safe technology across Ethereum and the ecosystems around it. Free to watch, free to reuse, funded through one public address.">
+<meta property="og:title" content="Support Ethereum 2027">
+<meta property="og:description" content="Fund open education on the quantum-safe transition. Every contribution goes to one public address, with a published report after the event.">
+<meta property="og:image" content="https://www.ethereum2027.com/social/partners.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6a4cff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f3ef;--ink:#0b0a12;--violet:#6a4cff}
+*{box-sizing:border-box}[hidden]{display:none!important}
+.mission{background:var(--ink);color:var(--paper)}.mission .m{font-size:clamp(34px,5.4vw,84px);max-width:16em;margin:18px 0 40px}.mission .three>div{border-top-color:rgba(255,255,255,.4)}.mission .mono.v{color:#b9a9ff}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Archivo","Arial Narrow",Arial,sans-serif;font-size:17px;line-height:1.45;-webkit-font-smoothing:antialiased}
+a{color:inherit}h1,h2,h3,p,ul{margin:0}
+.d{font-weight:900;font-stretch:75%;text-transform:uppercase;letter-spacing:-.01em;line-height:.9}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.05em;font-size:13px;line-height:1.55}
+.v{color:var(--violet)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.bar{position:sticky;top:0;z-index:9;display:flex;align-items:stretch;height:60px;background:var(--paper);border-bottom:1px solid var(--ink);font-weight:800;text-transform:uppercase;font-size:13px;line-height:1.15}
+.bar a{display:flex;align-items:center;gap:10px;padding:0 20px;text-decoration:none;border-right:1px solid var(--ink)}
+.bar svg{width:18px;height:28px}
+.bar .r{margin-left:auto;border-right:0;border-left:1px solid var(--ink);background:var(--violet);color:#fff}
+.bar .r:hover{background:var(--ink)}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;border-bottom:1px solid var(--ink)}
+.hero>div{padding:clamp(40px,7vw,96px) clamp(24px,5vw,64px)}
+.hero h1{font-size:clamp(54px,9.5vw,150px)}
+.hero .lede{font-weight:700;font-size:clamp(19px,1.9vw,26px);line-height:1.25;max-width:26em;margin-top:28px}
+.hero .side{background:var(--violet);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.hero .side b{font-size:clamp(30px,3.6vw,52px)}
+section{padding:clamp(48px,7vw,96px) 0;border-bottom:1px solid var(--ink)}
+.head{display:grid;grid-template-columns:1fr 2fr;gap:24px;align-items:end;margin-bottom:36px}
+.head h2{font-size:clamp(38px,6vw,88px)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.three>div{border-top:1px solid var(--ink);padding-top:16px}
+.three h3{font-size:30px;margin:12px 0 10px}
+.two{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ink)}
+.card{padding:36px 28px 40px;display:flex;flex-direction:column;gap:16px}
+.card h3{font-size:clamp(36px,4.6vw,68px)}
+.card.a{background:var(--violet);color:#fff}
+.card.b{border-left:1px solid var(--ink)}
+.card ul{padding-left:18px;display:grid;gap:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;font-weight:800;font-size:14px;text-transform:uppercase;text-decoration:none;padding:14px 22px;border:1px solid currentColor;border-radius:999px;background:transparent;color:inherit;cursor:pointer;font-family:inherit;transition:background .15s,color .15s,transform .12s}
+.btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn:active{transform:scale(.97)}
+.card.a .btn:hover{background:#fff;color:var(--violet);border-color:#fff}
+.addr{border:1px solid var(--ink);background:#fff;padding:28px;display:grid;gap:14px}
+.addr code{font-family:"JetBrains Mono",monospace;font-size:clamp(14px,1.9vw,22px);font-weight:700;word-break:break-all}
+.addr .row{display:flex;flex-wrap:wrap;gap:10px}
+.steps{counter-reset:s;display:grid;gap:0;border-top:1px solid var(--ink)}
+.steps div{counter-increment:s;display:grid;grid-template-columns:90px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--ink)}
+.steps div::before{content:"0" counter(s);font-weight:900;font-stretch:75%;font-size:44px;line-height:.9;color:var(--violet)}
+.steps h3{font-size:26px;margin-bottom:6px}
+details{border-top:1px solid var(--ink);padding:18px 0}
+details:last-of-type{border-bottom:1px solid var(--ink)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:900;font-stretch:75%;text-transform:uppercase;font-size:clamp(20px,2.4vw,30px)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--violet)}details[open] summary::after{content:"–"}
+details p{margin-top:10px;max-width:60em}
+footer{background:var(--ink);color:var(--paper);padding:48px 0}
+footer .f{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+footer a{text-decoration:none}footer a:hover{color:#b9a9ff}
+@media(max-width:860px){.hero,.two,.three,.head{grid-template-columns:1fr}.card.b{border-left:0;border-top:1px solid var(--ink)}.steps div{grid-template-columns:60px 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <a href="./" aria-label="Back to Ethereum 2027">
+    <svg viewBox="0 0 12 18" aria-hidden="true"><polygon points="6,0 12,9.6 6,12.4 0,9.6"/><polygon points="0,10.9 6,13.7 12,10.9 6,18"/></svg>
+    <span>Ethereum<br>2027</span>
+  </a>
+  <a href="./#agenda">Panels</a>
+  <a class="r" href="#back">Back the event</a>
+</header>
+
+<main>
+<div class="hero">
+  <div>
+    <p class="mono v">[ Supporters ]</p>
+    <h1 class="d" style="margin-top:18px">Support<br>Ethereum<br>2027</h1>
+    <p class="lede">Our mission is open education on quantum-safe technology: how Ethereum, and the ecosystems around it, get ready for quantum computing, explained for people who are not researchers.</p>
+  </div>
+  <div class="side">
+    <p class="mono">Monday 4 January 2027<br>9 AM ET · 14:00 UTC<br>Live on X</p>
+    <b class="d">Every panel and every clip stays free to watch and free to reuse.</b>
+    <p class="mono">Run by volunteers. One public address. A published report after the event.</p>
+  </div>
+</div>
+
+<section class="mission"><div class="wrap">
+  <p class="mono v">[ Mission ]</p>
+  <p class="d m">Make the quantum-safe transition understandable for everyone.</p>
+  <div class="three">
+    <div><span class="mono v">[ 01 ]</span><h3 class="d">Educate</h3><p>Plain-language panels and explainers on what quantum computing breaks, what replaces it, and what it costs.</p></div>
+    <div><span class="mono v">[ 02 ]</span><h3 class="d">Across ecosystems</h3><p>Ethereum first, then the wallets, layer 2s, other chains and financial apps that all have to make the same move.</p></div>
+    <div><span class="mono v">[ 03 ]</span><h3 class="d">In the open</h3><p>Free to watch and free to reuse, so anyone can teach from it.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><p class="mono v">[ 01 ] Why</p><h2 class="d">The gap we want to close</h2></div>
+  <div class="three">
+    <div><span class="mono">[ The problem ]</span><h3 class="d">Too technical</h3><p>The most important conversations about Ethereum's next years, starting with the move to quantum-safe cryptography, happen in research calls most holders can't follow.</p></div>
+    <div><span class="mono">[ What we do ]</span><h3 class="d">Put it in plain words</h3><p>We bring the people doing the work onto one stage and ask them to explain it for holders, traders and newcomers.</p></div>
+    <div><span class="mono">[ Why funding ]</span><h3 class="d">Reach</h3><p>A live stream reaches whoever is online that hour. Clips and distribution are what carry it to everyone else, and those cost money.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><p class="mono v">[ 02 ] Where it goes</p><h2 class="d">What the fund pays for</h2></div>
+  <div class="steps">
+    <div><span><h3 class="d">Production</h3><p>A stream operator, so speakers, slides and graphics are handled properly while the panels run.</p></span></div>
+    <div><span><h3 class="d">Clips of every panel</h3><p>Short, captioned clips of the key moments, published in the days after the event.</p></span></div>
+    <div><span><h3 class="d">Distribution</h3><p>Getting those clips in front of people beyond the live audience.</p></span></div>
+  </div>
+  <p class="mono" style="margin-top:22px">The organisers are not paid from the fund. Anything left over carries into the next edition.</p>
+</div></section>
+
+<section id="back"><div class="wrap">
+  <div class="head"><p class="mono v">[ 03 ] Two ways</p><h2 class="d">Back it or support it</h2></div>
+  <div class="two">
+    <div class="card a">
+      <span class="mono">[ Individuals ]</span><h3 class="d">Backers</h3>
+      <p>Any amount, sent to the public fund address. No form and no minimum.</p>
+      <ul><li>Your contribution shows up onchain with everyone else's.</li><li>You get the post-event report like everyone else.</li></ul>
+      <a class="btn" href="#fund">See the fund address</a>
+    </div>
+    <div class="card b">
+      <span class="mono">[ Organisations ]</span><h3 class="d">Supporters</h3>
+      <p>For teams that want to stand behind the event. Supporters are listed under "Supported by" on the site and the Luma page.</p>
+      <ul><li>Listing is at the organisers' discretion, so the event stays credible for speakers.</li><li>Supporters don't choose topics, speakers or questions.</li></ul>
+      <a class="btn" href="https://x.com/marilyn100x" target="_blank" rel="noopener">Message @marilyn100x ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="fund"><div class="wrap">
+  <div class="head"><p class="mono v">[ 04 ] The fund</p><h2 class="d">One public address</h2></div>
+  <div class="addr">
+    <span class="mono" data-chain>Ethereum mainnet</span>
+    <code data-addr>Address published soon</code>
+    <div class="row">
+      <button class="btn" type="button" data-copy hidden>Copy address</button>
+      <a class="btn" data-explorer hidden target="_blank" rel="noopener">View on Etherscan ↗</a>
+      <a class="btn" data-fundpage hidden target="_blank" rel="noopener">Open the fund page ↗</a>
+    </div>
+    <p class="mono" data-note>The address goes live before the first announcement. Follow @marilyn100x and @francescoswiss on X for the link.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><p class="mono v">[ 05 ] Transparency</p><h2 class="d">How we report</h2></div>
+  <div class="three">
+    <div><span class="mono">[ Before ]</span><h3 class="d">Budget</h3><p>We publish what we plan to spend on production, clips and distribution before asking for anything.</p></div>
+    <div><span class="mono">[ During ]</span><h3 class="d">Onchain</h3><p>Everything that comes in is visible at the fund address as it arrives.</p></div>
+    <div><span class="mono">[ After ]</span><h3 class="d">Report</h3><p>Within two weeks of the event we publish what came in, what it paid for, and what is left.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><p class="mono v">[ 06 ] FAQ</p><h2 class="d">Good to know</h2></div>
+  <details open><summary>Is the event still free?</summary><p>Yes. Watching live on X is free and needs no ticket. The fund pays for production and reach, not access.</p></details>
+  <details><summary>Who holds the funds?</summary><p>The fund address is controlled by the organisers and is used for nothing else. It is not connected to any speaker's or supporter's organisation.</p></details>
+  <details><summary>Is this a tax-deductible donation?</summary><p>No. Ethereum 2027 is run by two individuals, not a registered charity, so we can't issue tax receipts.</p></details>
+  <details><summary>Do supporters get a say in the content?</summary><p>No. Supporters are thanked and listed. They don't pick topics, speakers or questions.</p></details>
+  <details><summary>What if you raise more than you need?</summary><p>Anything left after the event is reported and carried into the next edition.</p></details>
+  <details><summary>Can I reuse the clips?</summary><p>Yes. Every panel and clip is free to watch, share and reuse with credit.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap f">
+  <a class="d" style="font-size:34px" href="./">Ethereum 2027</a>
+  <span class="mono"><a href="https://x.com/marilyn100x" target="_blank" rel="noopener">@marilyn100x</a> · <a href="https://x.com/francescoswiss" target="_blank" rel="noopener">@francescoswiss</a> · <a href="./#register">Register</a></span>
+</div></footer>
+
+<script>
+/* ---------- EDIT HERE ---------- */
+const FUND = {
+  address: "",              // TODO: the public fund address (0x… or an ENS name)
+  chain: "Ethereum mainnet",
+  explorer: "",             // e.g. "https://etherscan.io/address/0x…"
+  page: "",                 // optional: public fund page (Juicebox, Giveth…)
+};
+/* -------------------------------- */
+const q = s => document.querySelector(s);
+q("[data-chain]").textContent = FUND.chain;
+if (FUND.address) {
+  q("[data-addr]").textContent = FUND.address;
+  q("[data-note]").textContent = "Send ETH or stablecoins on " + FUND.chain + " only. Check the address against the one posted by @marilyn100x before sending.";
+  const c = q("[data-copy]"); c.hidden = false;
+  c.addEventListener("click", async () => { try { await navigator.clipboard.writeText(FUND.address); c.textContent = "Copied"; setTimeout(() => c.textContent = "Copy address", 1600); } catch (e) {} });
+}
+if (FUND.explorer) { const e = q("[data-explorer]"); e.href = FUND.explorer; e.hidden = false; }
+if (FUND.page) { const p = q("[data-fundpage]"); p.href = FUND.page; p.hidden = false; }
+</script>
+</body>
+</html>
