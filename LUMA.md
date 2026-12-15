@@ -13,7 +13,7 @@
 
 ## Description
 
-Ethereum changed more in 2026 than most holders could follow. Ethereum 2027 puts the people behind those changes on one stage for one evening.
+Ethereum changed more in 2026 than most holders could follow. Ethereum 2027 puts the people behind those changes on one stage for one live session.
 
 It is a free online conference, live on X. Three panels, 45 minutes each, with speakers from the Ethereum Foundation, Ethlabs, Ethereum Institutional, EthSystems and leading ETH holders.
 
