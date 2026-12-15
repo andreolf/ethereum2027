@@ -773,8 +773,7 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
     <p class="sp3">Ethereum 2027 is a non-profit event. Sponsor funds pay for distribution, so the conversation reaches people beyond the live stream.</p>
     <p class="lab spk2">Your funds pay for</p>
     <div class="spt"><div><span class="mono">01</span><b class="d">Short clips of every panel</b></div><div><span class="mono">02</span><b class="d">A creator campaign on X</b></div></div>
-    <a class="sbtn d" id="sbtn" href="mailto:marilyncryptic2@gmail.com">Become a sponsor <span class="mono">[ Email ]</span></a>
-    <a class="sbtn d" href="support.html" style="margin-top:12px">Back the event <span class="mono">[ How the fund works ]</span></a>
+    <a class="sbtn d" id="sbtn" href="support.html">Become a supporter <span class="mono">[ How it works ]</span></a>
   </div>
 </section>
 
@@ -790,8 +789,8 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
   <div class="fv"><div class="vox" data-vox='{"eth":"both","h":0.84,"gain":1.1}'></div></div>
   <div class="fc">
     <a class="cta ca1" href="https://x.com/marilyn100x"><i class="dots"></i><span class="lab">Watch on X</span></a>
-    <a class="cta ca2 smail" href="mailto:marilyncryptic2@gmail.com"><i class="dots"></i><span class="lab">Become a sponsor</span></a>
-    <div class="fx mono"><p>[ Contact ]</p><a href="https://x.com/marilyn100x">X, @marilyn100x</a><a href="https://x.com/francescoswiss">X, @francescoswiss</a><a class="smail" href="mailto:marilyncryptic2@gmail.com">marilyncryptic2@gmail.com</a></div>
+    <a class="cta ca2" href="support.html"><i class="dots"></i><span class="lab">Become a supporter</span></a>
+    <div class="fx mono"><p>[ Contact ]</p><a href="https://x.com/marilyn100x">X, @marilyn100x</a><a href="https://x.com/francescoswiss">X, @francescoswiss</a></div>
     <div class="fx mono"><p>[ Site index ]</p><a href="#about">About</a><a href="#agenda">Panels</a><a href="#speakers">Speakers</a><a href="#register">Register</a><a href="#hosts">Hosts</a><a href="support.html">Support</a><a href="#watch">Watch live</a><a href="#sponsors">Sponsors</a><a href="#faq">FAQ</a><a href="#top">[ Back to top ]</a></div>
     <p class="fb mono"><span>[ Ethereum 2027 ]</span><span>[ Monday 4 January 2027, 9 AM ET, 3 PM CET, 7:30 PM IST ]</span><span>[ Live on X ]</span><span>[ Independent, non-profit event ]</span></p>
   </div>
@@ -801,7 +800,6 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
 const EVENT = { date: '2027-01-04', start: '2027-01-04T14:00:00Z', tz: '+05:30' };
 const LUMA = 'https://luma.com/morz5rj7'; // TODO: paste the Luma event URL here. Register buttons stay hidden until it is set.
 const GCAL = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ethereum%202027&dates=20270104T140000Z/20270104T164500Z&details=Three%20panels%20with%20the%20people%20building%20Ethereum.%20Watch%20live%3A%20https%3A%2F%2Fx.com%2Fmarilyn100x%20and%20https%3A%2F%2Fx.com%2Ffrancescoswiss&location=https%3A%2F%2Fx.com%2Fmarilyn100x';
-const SPONSOR_MAIL = 'mailto:marilyncryptic2@gmail.com?subject=' + encodeURIComponent('Ethereum 2027 sponsorship');
 const SPEAKERS = [
   { id: 'barnabe-monnot', name: 'Barnabé Monnot', org: 'Ethlabs', role: 'Speaker', panels: [1] },
   { id: 'marius-smith', name: 'Marius Smith', org: 'Ethereum Institutional', role: 'Speaker', panels: [1] },
@@ -884,7 +882,6 @@ $('#agr').innerHTML = SCHEDULE.map(it => {
 $('#aud').innerHTML = `<article class="fr"><h4 class="d">Free on X</h4><p class="mono">The event streams live on X from @marilyn100x and @francescoswiss. Anyone on X can watch, with no ticket or sign-up.</p></article>` + AUDIENCE.map(a => `<article><p class="mono">[ For ]</p><h4 class="d">${a[0]}</h4><p class="mono">${a[1]}</p></article>`).join('');
 $('#fq').innerHTML = FAQ.map(q => `<article><h3 class="d">${q[0]}</h3><p class="mono">${q[1]}</p></article>`).join('');
 $('#gcal').href = GCAL; $('#gcal2').href = GCAL; $('#gcal3').href = GCAL;
-$$('#sbtn, .smail').forEach(a => { if (a.classList.contains('smail') && a.tagName === 'A' && a.closest('.fx')) return; a.href = SPONSOR_MAIL; });
 $('#names').textContent = SPEAKERS.map(s => s.name).join(' / ') + ' / More speakers soon';
 
 $('#dateLine').innerHTML = `Monday ${ED} ${MONTH[EM - 1]} ${EY}<br>9 AM ET, 3 PM CET, 7:30 PM IST<br>Free, live on X`;
