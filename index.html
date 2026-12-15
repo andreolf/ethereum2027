@@ -600,6 +600,10 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
   .names{font-size:8vw}
   .fv{min-height:180px}
 }
+.reg{padding-top:72px}.rgw{padding:0 24px 56px;max-width:920px;margin:0 auto}
+.rgw iframe{display:block;width:100%;height:480px;border:1px solid #0b0a12;background:#fff}
+.rgw p{margin-top:14px;text-align:center}
+@media(max-width:760px){.rgw{padding:0 16px 40px}.rgw iframe{height:620px}}
 .hsg{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #0b0a12;border-bottom:1px solid #0b0a12}
 .hsc{display:flex;flex-direction:column;gap:14px;padding:40px 24px 44px;min-height:280px;justify-content:space-between;transition:background .25s,color .25s}
 .hsc b{font-size:clamp(40px,5.6vw,104px);line-height:.9;text-transform:uppercase}
@@ -730,6 +734,12 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
   <div class="spg" id="spg"></div>
 </section>
 
+<section class="spk reg" id="register" aria-label="Register">
+  <div class="sph"><p class="mono">[ Register ]</p><h2 class="d h1l">Save your spot</h2><p class="mono">Free. Register to get a reminder, the stream link on the day, and the replay and clips afterwards.</p></div>
+  <div class="rgw"><iframe src="https://luma.com/embed/event/evt-iYJIt0CfVmcqs5b/simple" title="Register for Ethereum 2027 on Luma" loading="lazy" allow="fullscreen; payment" aria-hidden="false" tabindex="0"></iframe>
+  <p class="mono"><a class="sx" href="https://luma.com/morz5rj7" target="_blank" rel="noopener">Open the event page on Luma ↗</a></p></div>
+</section>
+
 <section class="spk hst" id="hosts" aria-label="Your hosts">
   <div class="sph"><p class="mono">[ Hosts ]</p><h2 class="d h1l">Your hosts</h2><p class="mono">Ethereum 2027 is an independent, non-profit event. These are the two people organising it and streaming it live on X.</p></div>
   <div class="hsg">
@@ -778,7 +788,7 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
     <a class="cta ca1" href="https://x.com/marilyn100x"><i class="dots"></i><span class="lab">Watch on X</span></a>
     <a class="cta ca2 smail" href="mailto:marilyncryptic2@gmail.com"><i class="dots"></i><span class="lab">Become a sponsor</span></a>
     <div class="fx mono"><p>[ Contact ]</p><a href="https://x.com/marilyn100x">X, @marilyn100x</a><a href="https://x.com/francescoswiss">X, @francescoswiss</a><a class="smail" href="mailto:marilyncryptic2@gmail.com">marilyncryptic2@gmail.com</a></div>
-    <div class="fx mono"><p>[ Site index ]</p><a href="#about">About</a><a href="#agenda">Panels</a><a href="#speakers">Speakers</a><a href="#hosts">Hosts</a><a href="#watch">Watch live</a><a href="#sponsors">Sponsors</a><a href="#faq">FAQ</a><a href="#top">[ Back to top ]</a></div>
+    <div class="fx mono"><p>[ Site index ]</p><a href="#about">About</a><a href="#agenda">Panels</a><a href="#speakers">Speakers</a><a href="#register">Register</a><a href="#hosts">Hosts</a><a href="#watch">Watch live</a><a href="#sponsors">Sponsors</a><a href="#faq">FAQ</a><a href="#top">[ Back to top ]</a></div>
     <p class="fb mono"><span>[ Ethereum 2027 ]</span><span>[ Monday 4 January 2027, 9 AM ET, 3 PM CET, 7:30 PM IST ]</span><span>[ Live on X ]</span><span>[ Independent, non-profit event ]</span></p>
   </div>
 </footer>
@@ -874,7 +884,7 @@ $$('#sbtn, .smail').forEach(a => { if (a.classList.contains('smail') && a.tagNam
 $('#names').textContent = SPEAKERS.map(s => s.name).join(' / ') + ' / More speakers soon';
 
 $('#dateLine').innerHTML = `Monday ${ED} ${MONTH[EM - 1]} ${EY}<br>9 AM ET, 3 PM CET, 7:30 PM IST<br>Free, live on X`;
-$$('.luma').forEach(a => { if (LUMA) { a.href = LUMA; a.target = '_blank'; a.rel = 'noopener'; } else a.style.display = 'none'; });
+$$('.luma').forEach(a => { a.href = '#register'; });
 $('#agDay').textContent = `${pad(ED)} ${MON[EM - 1]}`;
 $('#season').innerHTML = `${EY}-${MON[EM - 1]}<br>Season 01`;
 
