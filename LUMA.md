@@ -2,14 +2,14 @@
 
 **Event name:** Ethereum 2027
 
-**Start:** Mon 4 Jan 2027, 14:00 UTC / 9:00 AM ET
+**Start:** Mon 4 Jan 2027, 9:00 AM ET (14:00 UTC, 7:30 PM IST)
 **End:** Mon 4 Jan 2027, 16:45 UTC
 **Location:** Virtual. Join link: https://x.com/marilyn100x (Luma takes one join link; swap for the X broadcast link once scheduled). Second stream, named in the description: https://x.com/francescoswiss
 **Tickets:** Free, no approval, unlimited capacity
 **Hosts:** Marilyn, Francesco Andreoli
 **Cover:** luma-cover.png (1080x1080)
 **Theme colour:** #6a4cff
-**Event URL:** https://luma.com/morz5rj7
+**Event URL:** https://luma.com/Ethereum2027
 
 ## Description
 
@@ -50,7 +50,7 @@ https://www.ethereum2027.com
 
 ## Short blurb (X post, calendar invite)
 
-Ethereum 2027: a free online conference, live on X. Three panels on what happened in 2026, who is doing what, and what ETH should be worth. Mon 4 Jan, 14:00 UTC / 9 AM ET.
+Ethereum 2027: a free online conference, live on X. Three panels on what happened in 2026, who is doing what, and what ETH should be worth. Mon 4 Jan, 9 AM ET (14:00 UTC, 7:30 PM IST).
 
 ## Optional registration questions
 
