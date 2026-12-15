@@ -2,7 +2,7 @@
 
 **Event name:** Ethereum 2027
 
-**Start:** Mon 4 Jan 2027, 9:00 AM ET / 3:00 PM CET / 7:30 PM IST (14:00 UTC)
+**Start:** Mon 4 Jan 2027, 14:00 UTC / 9:00 AM ET
 **End:** Mon 4 Jan 2027, 16:45 UTC
 **Location:** Virtual. Join link: https://x.com/marilyn100x (Luma takes one join link; swap for the X broadcast link once scheduled). Second stream, named in the description: https://x.com/francescoswiss
 **Tickets:** Free, no approval, unlimited capacity
@@ -50,7 +50,7 @@ https://www.ethereum2027.com
 
 ## Short blurb (X post, calendar invite)
 
-Ethereum 2027: a free online conference, live on X. Three panels on what happened in 2026, who is doing what, and what ETH should be worth. Mon 4 Jan, 9 AM ET / 3 PM CET / 7:30 PM IST.
+Ethereum 2027: a free online conference, live on X. Three panels on what happened in 2026, who is doing what, and what ETH should be worth. Mon 4 Jan, 14:00 UTC / 9 AM ET.
 
 ## Optional registration questions
 
