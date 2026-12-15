@@ -148,6 +148,7 @@ footer a{text-decoration:none}footer a:hover{color:#b9a9ff}
   <div class="head"><p class="mono v">[ 04 ] The fund</p><h2 class="d">One public address</h2></div>
   <div class="addr">
     <span class="mono" data-chain>Ethereum mainnet</span>
+    <span class="mono v">Safe multisig · signers: the two organisers</span>
     <code data-addr>Address published soon</code>
     <div class="row">
       <button class="btn" type="button" data-copy hidden>Copy address</button>
@@ -170,7 +171,7 @@ footer a{text-decoration:none}footer a:hover{color:#b9a9ff}
 <section><div class="wrap">
   <div class="head"><p class="mono v">[ 06 ] FAQ</p><h2 class="d">Good to know</h2></div>
   <details open><summary>Is the event still free?</summary><p>Yes. Watching live on X is free and needs no ticket. The fund pays for production and reach, not access.</p></details>
-  <details><summary>Who holds the funds?</summary><p>The fund address is controlled by the organisers and is used for nothing else. It is not connected to any speaker's or supporter's organisation.</p></details>
+  <details><summary>Who holds the funds?</summary><p>The fund is a Safe multisig on Ethereum mainnet with the two organisers as signers. It is used for nothing else and is not connected to any speaker's or supporter's organisation.</p></details>
   <details><summary>Is this a tax-deductible donation?</summary><p>No. Ethereum 2027 is run by two individuals, not a registered charity, so we can't issue tax receipts.</p></details>
   <details><summary>Do supporters get a say in the content?</summary><p>No. Supporters are thanked and listed. They don't pick topics, speakers or questions.</p></details>
   <details><summary>What if you raise more than you need?</summary><p>Anything left after the event is reported and carried into the next edition.</p></details>
@@ -186,9 +187,9 @@ footer a{text-decoration:none}footer a:hover{color:#b9a9ff}
 <script>
 /* ---------- EDIT HERE ---------- */
 const FUND = {
-  address: "",              // TODO: the public fund address (0x… or an ENS name)
+  address: "0x5D6c04BDa98323dce8c8e622d2dC1Cb68e34D821", // Safe multisig, verified on Ethereum mainnet
   chain: "Ethereum mainnet",
-  explorer: "",             // e.g. "https://etherscan.io/address/0x…"
+  explorer: "https://etherscan.io/address/0x5D6c04BDa98323dce8c8e622d2dC1Cb68e34D821",
   page: "",                 // optional: public fund page (Juicebox, Giveth…)
 };
 /* -------------------------------- */
@@ -196,7 +197,7 @@ const q = s => document.querySelector(s);
 q("[data-chain]").textContent = FUND.chain;
 if (FUND.address) {
   q("[data-addr]").textContent = FUND.address;
-  q("[data-note]").textContent = "Send ETH or stablecoins on " + FUND.chain + " only. Check the address against the one posted by @marilyn100x before sending.";
+  q("[data-note]").textContent = "Send ETH or stablecoins on " + FUND.chain + " only. Check the address against the one posted by @marilyn100x and @francescoswiss before sending.";
   const c = q("[data-copy]"); c.hidden = false;
   c.addEventListener("click", async () => { try { await navigator.clipboard.writeText(FUND.address); c.textContent = "Copied"; setTimeout(() => c.textContent = "Copy address", 1600); } catch (e) {} });
 }
