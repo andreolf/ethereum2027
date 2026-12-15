@@ -609,6 +609,9 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
 .hsc b{font-size:clamp(40px,5.6vw,104px);line-height:.9;text-transform:uppercase}
 .hsc.h1{background:#6a4cff;color:#f5f3ef}.hsc.h2{background:#f5f3ef;color:#0b0a12;border-left:1px solid #0b0a12}
 .hsc.h1:hover{background:#0b0a12}.hsc.h2:hover{background:#6a4cff;color:#f5f3ef}
+.hsc{position:relative}.hsp{position:absolute;top:0;right:0;width:min(42%,300px);height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.06);transition:filter .5s}
+.hsc:hover .hsp{filter:none}.hsc:has(.hsp)>*:not(.hsp){max-width:54%}
+@media(max-width:760px){.hsp{position:static;width:100%;height:auto;aspect-ratio:1/1;order:-1;margin-bottom:6px}.hsc:has(.hsp)>*:not(.hsp){max-width:none}}
 .hst{padding-top:72px}
 @media(max-width:760px){.hsg{grid-template-columns:1fr}.hsc.h2{border-left:0;border-top:1px solid #0b0a12}.hsc{min-height:200px;padding:28px 16px}.hsc b{font-size:13vw}}
 .sx{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}.sx:hover{opacity:.7}
@@ -743,8 +746,8 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
 <section class="spk hst" id="hosts" aria-label="Your hosts">
   <div class="sph"><p class="mono">[ Hosts ]</p><h2 class="d h1l">Your hosts</h2><p class="mono">Ethereum 2027 is an independent, non-profit event. These are the two people organising it and streaming it live on X.</p></div>
   <div class="hsg">
-    <a class="hsc h1" href="https://x.com/marilyn100x" target="_blank" rel="noopener"><span class="mono">01 / Organiser</span><b class="d">Marilyn</b><span class="lab">@marilyn100x on X ↗</span><span class="mono">Live stream, speakers, sponsors</span></a>
-    <a class="hsc h2" href="https://x.com/francescoswiss" target="_blank" rel="noopener"><span class="mono">02 / Co-organiser</span><b class="d">Francesco Andreoli</b><span class="lab">@francescoswiss on X ↗</span><span class="mono">Live stream, registration, website</span></a>
+    <a class="hsc h1" href="https://x.com/marilyn100x" target="_blank" rel="noopener"><span class="mono">01 / Organiser</span><img class="hsp" src="images/marilyn.jpg" alt="Marilyn" loading="lazy" onerror="this.remove()"><b class="d">Marilyn</b><span class="lab">@marilyn100x on X ↗</span><span class="mono">Live stream, speakers, sponsors</span></a>
+    <a class="hsc h2" href="https://x.com/francescoswiss" target="_blank" rel="noopener"><span class="mono">02 / Co-organiser</span><img class="hsp" src="images/francesco-andreoli.jpg" alt="Francesco Andreoli" loading="lazy" onerror="this.remove()"><b class="d">Francesco Andreoli</b><span class="lab">@francescoswiss on X ↗</span><span class="mono">Live stream, registration, website</span></a>
   </div>
 </section>
 
