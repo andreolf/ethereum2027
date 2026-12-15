@@ -33,7 +33,7 @@ Organised by Marilyn ([@marilyn100x](https://x.com/marilyn100x)) and Francesco A
 Speakers, agenda, FAQ and links live in the constants at the top of the last `<script>` in `index.html`:
 
 - `SPEAKERS`: name, organisation, panels, optional `x` link. The photo is `images/<id>.jpg`.
-- `AGENDA`: panel titles, descriptions and times.
+- `SCHEDULE`: panel titles, descriptions and times.
 - `LUMA`: the Luma event URL.
 
 The fund address is in the `FUND` block at the bottom of `support.html`.
