@@ -8,9 +8,8 @@ Organised by Marilyn ([@marilyn100x](https://x.com/marilyn100x)) and Francesco A
 
 | What | Link |
 |---|---|
-| Site (preview) | https://andreolf.github.io/ethereum2027/ |
-| Site (production, once DNS is pointed) | https://www.ethereum2027.com |
-| Support page | https://andreolf.github.io/ethereum2027/support.html |
+| Site | https://www.ethereum2027.com |
+| Support page | https://www.ethereum2027.com/support.html |
 | Register on Luma | https://luma.com/Ethereum2027 |
 | Stream | https://x.com/marilyn100x and https://x.com/francescoswiss |
 | Fund (Safe, Ethereum mainnet) | [0x5D6c04BDa98323dce8c8e622d2dC1Cb68e34D821](https://etherscan.io/address/0x5D6c04BDa98323dce8c8e622d2dC1Cb68e34D821) |
@@ -40,6 +39,6 @@ The fund address is in the `FUND` block at the bottom of `support.html`.
 
 ## Deploy
 
-Every push to `main` publishes to GitHub Pages within about a minute.
+Every push to `main` publishes to https://www.ethereum2027.com within about a minute.
 
-To serve it on ethereum2027.com, point the domain's DNS at GitHub Pages (four `A` records for `@` to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and a `CNAME` for `www` to `andreolf.github.io`), then set `www.ethereum2027.com` as the custom domain under Settings → Pages.
+The domain's DNS points at GitHub Pages (four `A` records for `@` to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and a `CNAME` for `www` to `andreolf.github.io`). The `CNAME` file in this repo tells GitHub which domain to serve; don't delete it.
