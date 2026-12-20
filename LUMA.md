@@ -2,7 +2,7 @@
 
 **Event name:** Ethereum 2027
 
-**Start:** Mon 4 Jan 2027, 9:00 AM ET (14:00 UTC, 7:30 PM IST)
+**Start:** Mon 4 Jan 2027, 8:45 AM ET (13:45 UTC, 7:15 PM IST)
 **End:** Mon 4 Jan 2027, 16:45 UTC
 **Location:** Virtual. Join link: https://x.com/marilyn100x (Luma takes one join link; swap for the X broadcast link once scheduled). Second stream, named in the description: https://x.com/francescoswiss
 **Tickets:** Free, no approval, unlimited capacity
@@ -19,7 +19,7 @@ It is a free online conference, live on X. Three panels, 45 minutes each, with s
 
 **Agenda (UTC)**
 
-- 14:00 Welcome
+- 13:45 Stream opens
 - 14:05 Panel 1: 2026 in review and what to expect from Ethereum in 2027. What changed this year, what ships next, and how the roadmap moves toward quantum safety and the AI era.
 - 15:00 Panel 2: Who is doing what: EF, Ethlabs, Ethereum Institutional and EthSystems. Four organisations now share the work of building Ethereum. Each explains what it owns and what to follow in 2027.
 - 15:55 Panel 3: The institutional case for ETH in 2027. Treasury companies, institutions and long-term builders on why they hold ETH and build on Ethereum.
@@ -50,7 +50,7 @@ https://www.ethereum2027.com
 
 ## Short blurb (X post, calendar invite)
 
-Ethereum 2027: a free online conference, live on X. Three panels on what happened in 2026, who is doing what, and why institutions hold ETH. Mon 4 Jan, 9 AM ET (14:00 UTC, 7:30 PM IST).
+Ethereum 2027: a free online conference, live on X. Three panels on what happened in 2026, who is doing what, and why institutions hold ETH. Mon 4 Jan, 8:45 AM ET (13:45 UTC, 7:15 PM IST).
 
 ## Optional registration questions
 
