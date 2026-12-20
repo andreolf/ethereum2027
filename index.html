@@ -894,7 +894,7 @@ function tile(i) {
 $$('.hero .sp').forEach(f => { f.innerHTML = tile(+f.dataset.i); });
 const spg = $('#spg');
 let spHTML = '';
-for (let i = 0; i < SPEAKERS.length + OPEN_SLOTS; i++) spHTML += `<figure class="sp">${tile(i)}</figure>`;
+for (let i = 0; i < SPEAKERS.length + OPEN_SLOTS; i++) spHTML += `<figure class="sp">${tile(i).replace(/lab b\d/, i < SPEAKERS.length ? 'lab b0' : 'lab b2')}</figure>`;
 spg.innerHTML = spHTML;
 
 const chip = id => { const s = byId[id]; return `<span class="chip"><img src="${photo(s)}" alt="" loading="lazy">${s.name}</span>`; };
