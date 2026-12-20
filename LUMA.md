@@ -22,7 +22,7 @@ It is a free online conference, live on X. Three panels, 45 minutes each, with s
 - 14:00 Welcome
 - 14:05 Panel 1: 2026 in review and what to expect from Ethereum in 2027. What changed this year, what ships next, and how the roadmap moves toward quantum safety and the AI era.
 - 15:00 Panel 2: Who is doing what: EF, Ethlabs, Ethereum Institutional and EthSystems. Four organisations now share the work of building Ethereum. Each explains what it owns and what to follow in 2027.
-- 15:55 Panel 3: What should ETH be worth, and why? Treasury companies, asset managers and long-term builders make the case for ETH as a store of value.
+- 15:55 Panel 3: The institutional case for ETH in 2027. Treasury companies, institutions and long-term builders on why they hold ETH and build on Ethereum.
 - 16:40 Closing
 
 **Confirmed so far**
@@ -32,7 +32,7 @@ Barnabé Monnot (Ethlabs), Marius Smith (Ethereum Institutional), Mo Jalil (EthS
 **Who it is for**
 
 - Believers: see how the four organisations work together and what each one owns in 2027.
-- Traders: hear the case for what ETH should be worth from the people holding it.
+- Traders: hear the institutional case for ETH from the people holding it and building on it.
 - New people: get clear reasons to care about Ethereum.
 
 **How to watch**
@@ -50,7 +50,7 @@ https://www.ethereum2027.com
 
 ## Short blurb (X post, calendar invite)
 
-Ethereum 2027: a free online conference, live on X. Three panels on what happened in 2026, who is doing what, and what ETH should be worth. Mon 4 Jan, 9 AM ET (14:00 UTC, 7:30 PM IST).
+Ethereum 2027: a free online conference, live on X. Three panels on what happened in 2026, who is doing what, and why institutions hold ETH. Mon 4 Jan, 9 AM ET (14:00 UTC, 7:30 PM IST).
 
 ## Optional registration questions
 
