@@ -832,15 +832,14 @@ const SPEAKERS = [
   { id: 'william-mougayar', name: 'William Mougayar', org: '', role: 'Host', panels: [3], x: 'https://x.com/wmougayar' }
 ];
 const SCHEDULE = [
-  { kind: 'row', title: 'Opening with Marilyn and Francesco', et: '8:45 to 9:00 AM ET' },
-  { kind: 'row', title: 'Welcome', et: '9:00 to 9:05 AM ET' },
+  { kind: 'panel', label: 'Opening words', dur: '20 min', title: 'Welcome to Ethereum 2027', desc: 'Marilyn and Francesco open the stream, explain why they started Ethereum 2027 and walk through the day.', et: '8:45 to 9:05 AM', ist: '7:15 to 7:35 PM', utc: '13:45 to 14:05', hosts: ['marilyn', 'francesco'], speakers: [], open: false },
   { kind: 'panel', label: 'Opening fireside', dur: '25 min', title: 'Ethereum in 2027: a conversation with Joe Lubin', desc: 'Joe Lubin, co-founder of Ethereum and founder of Consensys, on the state of the ecosystem, the quantum-safe transition and what comes next. In conversation with Francesco Andreoli.', et: '9:05 to 9:30 AM', ist: '7:35 to 8:00 PM', utc: '14:05 to 14:30', hosts: ['francesco'], speakers: ['joe-lubin'], open: false },
   { kind: 'panel', n: 1, dur: '40 min', title: '2026 in review and what to expect from Ethereum in 2027', desc: 'What changed on Ethereum this year, what ships next, and how the roadmap moves toward quantum safety and the AI era.', et: '9:30 to 10:10 AM', ist: '8:00 to 8:40 PM', utc: '14:30 to 15:10', hosts: ['marilyn'], speakers: ['barnabe-monnot', 'marius-smith', 'mo-jalil'], open: false },
   { kind: 'row', title: 'Break', et: '5 min' },
   { kind: 'panel', n: 2, dur: '40 min', title: 'Who is doing what: EF, Ethlabs, Ethereum Institutional and EthSystems', desc: 'Four organisations now share the work of building Ethereum. Each explains what it owns, how they work together and what to follow in 2027.', et: '10:15 to 10:55 AM', ist: '8:45 to 9:25 PM', utc: '15:15 to 15:55', hosts: ['marilyn', 'francesco'], speakers: ['jason-chaskin', 'david-walsh', 'mo-jalil', 'binji'], open: false },
   { kind: 'row', title: 'Break', et: '5 min' },
   { kind: 'panel', n: 3, dur: '40 min', title: 'The institutional case for ETH in 2027', desc: 'Treasury companies, institutions and long-term builders on why they hold ETH and build on Ethereum, and what they need from it next.', et: '11:00 to 11:40 AM', ist: '9:30 to 10:10 PM', utc: '16:00 to 16:40', hosts: ['william-mougayar', 'francesco'], speakers: ['joseph-chalom', 'michael-kriak', 'julian-zawistowski'], open: false },
-  { kind: 'row', title: 'Closing words', et: '11:40 to 11:45 AM ET' }
+  { kind: 'panel', label: 'Closing words', dur: '5 min', title: 'Wrap-up and what comes next', desc: 'Marilyn and Francesco close the day and share what is planned for the next editions.', et: '11:40 to 11:45 AM', ist: '10:10 to 10:15 PM', utc: '16:40 to 16:45', hosts: ['marilyn', 'francesco'], speakers: [], open: false }
 ];
 const HOSTS = { marilyn: { name: 'Marilyn', img: 'images/marilyn.jpg' }, francesco: { name: 'Francesco Andreoli', img: 'images/francesco-andreoli.jpg' } };
 const AUDIENCE = [
@@ -903,7 +902,7 @@ $('#agr').innerHTML = SCHEDULE.map(it => {
   const hchip = id => byId[id] ? chip(id) : `<span class="chip"><img src="${HOSTS[id].img}" alt="" loading="lazy">${HOSTS[id].name}</span>`;
   const host = `<span class="chip h">${it.hosts.length > 1 ? 'Hosts' : 'Host'}</span>` + it.hosts.map(hchip).join('');
   const sp = it.speakers.map(chip).join('') + (it.extra || []).map(n => `<span class="chip" style="padding-left:16px;min-height:42px">${n}</span>`).join('') + (it.open ? '<span class="chip o">More to be announced</span>' : '');
-  return `<div class="pn"><div class="pt"><p class="mono">[ ${it.label || 'Panel ' + pad(it.n)} ] ${it.dur}</p><b>${it.et.replace(' to ', '-')}</b><span class="mono">ET / ${it.utc} UTC / ${it.ist} IST</span></div><div><h3 class="d">${it.title}</h3><p class="mono pd">${it.desc}</p><div class="pp lab">${host}${sp}</div></div></div>`;
+  return `<div class="pn"><div class="pt"><p class="mono">[ ${it.label || 'Panel ' + pad(it.n)} ] ${it.dur}</p><b>${it.et.replace(' to ', '-')}</b><span class="mono">ET / ${it.utc} UTC / ${it.ist} IST</span></div><div><h3 class="d">${it.title}</h3><p class="mono pd">${it.desc}</p><div class="pp lab">${sp}${host}</div></div></div>`;
 }).join('');
 $('#aud').innerHTML = `<article class="fr"><h4 class="d">Free on X</h4><p class="mono">The event streams live on X from @marilyn100x and @francescoswiss. Anyone on X can watch, with no ticket or sign-up.</p></article>` + AUDIENCE.map(a => `<article><p class="mono">[ For ]</p><h4 class="d">${a[0]}</h4><p class="mono">${a[1]}</p></article>`).join('');
 $('#fq').innerHTML = FAQ.map(q => `<article><h3 class="d">${q[0]}</h3><p class="mono">${q[1]}</p></article>`).join('');
