@@ -830,6 +830,7 @@ const SPEAKERS = [
   { id: 'joseph-chalom', name: 'Joseph Chalom', org: 'SharpLink', role: 'Speaker', panels: [3] },
   { id: 'julian-zawistowski', name: 'Julian Zawistowski', org: 'Golem', role: 'Speaker', panels: [3] },
   { id: 'michael-kriak', name: 'Michael Kriak', org: 'CEO, Consensys', role: 'Speaker', panels: [3] },
+  { id: 'markus-schmitt', name: 'Markus Schmitt', org: 'CEO, Fynd', role: 'Speaker', panels: [], session: 'Session to be announced' },
   { id: 'william-mougayar', name: 'William Mougayar', org: '', role: 'Host', panels: [3], x: 'https://x.com/wmougayar' }
 ];
 const SCHEDULE = [
@@ -895,7 +896,7 @@ $$('.hero .sp').forEach(f => { f.innerHTML = tile(+f.dataset.i); });
 const spg = $('#spg');
 let spHTML = '';
 $('#ncf').innerHTML = pad(SPEAKERS.length) + ' names<br>confirmed';
-for (let i = 0; i < SPEAKERS.length + OPEN_SLOTS; i++) spHTML += `<figure class="sp">${tile(i).replace(/lab b\d/, i < SPEAKERS.length ? 'lab b0' : 'lab b2')}</figure>`;
+for (let i = 0; i < SPEAKERS.length + (SPEAKERS.length % 4 ? OPEN_SLOTS : 0); i++) spHTML += `<figure class="sp">${tile(i).replace(/lab b\d/, i < SPEAKERS.length ? 'lab b0' : 'lab b2')}</figure>`;
 spg.innerHTML = spHTML;
 
 const chip = id => { const s = byId[id]; return `<span class="chip"><img src="${photo(s)}" alt="" loading="lazy">${s.name}</span>`; };
