@@ -820,7 +820,7 @@ const EVENT = { date: '2027-01-04', start: '2027-01-04T13:55:00Z', tz: '+05:30' 
 const LUMA = 'https://luma.com/Ethereum2027';
 const GCAL = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ethereum%202027&dates=20270104T135500Z/20270104T164500Z&details=Three%20panels%20with%20the%20people%20building%20Ethereum.%20Watch%20live%3A%20https%3A%2F%2Fx.com%2Fmarilyn100x%20and%20https%3A%2F%2Fx.com%2Ffrancescoswiss&location=https%3A%2F%2Fx.com%2Fmarilyn100x';
 const SPEAKERS = [
-  { id: 'joe-lubin', name: 'Joe Lubin', org: 'Co-founder of Ethereum, CEO of MetaMask & Executive Chairman of Consensys', role: 'Speaker', panels: [], session: 'Opening fireside' },
+  { id: 'joe-lubin', name: 'Joe Lubin', org: 'Co-founder of Ethereum, CEO of MetaMask & Executive Chairman of Consensys', short: 'Co-founder of Ethereum', role: 'Speaker', panels: [], session: 'Opening fireside' },
   { id: 'barnabe-monnot', name: 'Barnabé Monnot', org: 'Ethlabs', role: 'Speaker', panels: [1] },
   { id: 'marius-smith', name: 'Marius Smith', org: 'Ethereum Institutional', role: 'Speaker', panels: [1] },
   { id: 'mo-jalil', name: 'Mo Jalil', org: 'EthSystems', role: 'Speaker', panels: [1, 2] },
@@ -885,14 +885,15 @@ function initials(n) { return n.split(/\s+/).map(w => w[0]).join('').slice(0, 2)
 const byId = Object.fromEntries(SPEAKERS.map(s => [s.id, s]));
 const photo = s => 'images/' + s.id + '.jpg';
 const panelsText = p => 'Panel ' + p.join(' and ');
-function tile(i) {
+function tile(i, compact) {
   const num = pad(i + 1);
   const s = SPEAKERS[i];
   if (!s) return `<div class="vox" data-vox='{"text":"+","gain":0.6}'></div><figcaption class="lab b${i % 4}"><span>${num}</span><span>More speakers<small>Announced as they confirm</small></span></figcaption>`;
-  const sub = (s.org ? s.org + ', ' : '') + (s.role === 'Host' ? 'host, ' : '') + (s.session || panelsText(s.panels)).toLowerCase();
+  const org = compact ? (s.short || s.org) : s.org;
+  const sub = (org ? org + ', ' : '') + (s.role === 'Host' ? 'host, ' : '') + (s.session || panelsText(s.panels)).toLowerCase();
   return `<div class="ph"><img src="${photo(s)}" alt="${s.name}" loading="lazy" decoding="async"></div><figcaption class="lab b${i % 4}"><span>${num}</span><span>${s.x ? `<a class="sx" href="${s.x}" target="_blank" rel="noopener" aria-label="${s.name} on X">${s.name} ↗</a>` : s.name}<small>${sub.charAt(0).toUpperCase() + sub.slice(1)}</small></span></figcaption>`;
 }
-$$('.hero .sp').forEach(f => { f.innerHTML = tile(+f.dataset.i); });
+$$('.hero .sp').forEach(f => { f.innerHTML = tile(+f.dataset.i, true); });
 const spg = $('#spg');
 let spHTML = '';
 $('#ncf').innerHTML = pad(SPEAKERS.length) + ' names<br>confirmed';
