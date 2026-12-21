@@ -1,6 +1,6 @@
 # Ethereum 2027
 
-A free online conference on where Ethereum goes next. Monday 4 January 2027, 8:45 AM ET (13:45 UTC, 7:15 PM IST), live on X.
+A free online conference on where Ethereum goes next. Monday 4 January 2027, 8:55 AM ET (13:55 UTC, 7:25 PM IST), live on X.
 
 Organised by Marilyn ([@marilyn100x](https://x.com/marilyn100x)) and Francesco Andreoli ([@francescoswiss](https://x.com/francescoswiss)).
 
