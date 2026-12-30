@@ -22,9 +22,9 @@ Organised by Marilyn ([@marilyn100x](https://x.com/marilyn100x)) and Francesco A
 | `support.html` | Mission, what the fund pays for, the fund address, and how we report. |
 | `images/` | Speaker photos, named `<speaker id>.jpg`. Host photos go here as `marilyn.jpg` and `francesco-andreoli.jpg`. |
 | `social/` | X thumbnails (1600x900): announcement, one per panel, partners. |
+| `assets/` | Ethereum mark, "Live on X" stamp, and sponsor logos. |
 | `og.png` | Link preview image (1200x630). |
 | `luma-cover.png` | Luma cover (1080x1080). |
-| `assets/` | Ethereum mark and "Live on X" stamp as SVG. |
 | `LUMA.md` | Luma event copy and settings. |
 
 ## Editing
