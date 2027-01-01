@@ -15,7 +15,7 @@
 
 Ethereum changed more in 2026 than most holders could follow. Ethereum 2027 puts the people behind those changes on one stage for one live session.
 
-It is a free online conference, live on X. Four panels with speakers from the Ethereum Foundation, Ethlabs, Ethereum Institutional, EthSystems, Intuition, Fynd and leading ETH holders.
+It is a free online conference, live on X. Four panels with speakers from the Ethereum Foundation, Ethlabs, Ethereum Institutional, EthSystems, Giveth, Dappnode, Intuition, Fynd and leading ETH holders.
 
 **Agenda (UTC)**
 
@@ -23,8 +23,8 @@ It is a free online conference, live on X. Four panels with speakers from the Et
 - 14:00 Ethereum in 2027: a conversation with Joe Lubin. Joe Lubin. Host: Francesco
 - 14:15 Panel 1: 2026 in review and what to expect from Ethereum in 2027. Barnabé Monnot, Marius Smith, Mo Jalil. Host: Marilyn
 - 14:55 Break (5 min)
-- 15:00 Panel 2: Who is doing what: EF, Ethlabs, Ethereum Institutional and EthSystems. Jason Chaskin, David Walsh, Mo Jalil, Binji. Hosts: Marilyn and Francesco
-- 15:45 Break (10 min)
+- 15:00 Panel 2: Who is doing what: EF, Ethlabs, Ethereum Institutional, EthSystems and Giveth. Jason Chaskin, David Walsh, Mo Jalil, Binji, Griff Green. Hosts: Marilyn and Francesco
+- 15:53 Break (2 min)
 - 15:55 Panel 3: The institutional case for ETH in 2027. Joseph Chalom, Michael Kriak, Julian Zawistowski. Host: William Mougayar
 - 16:40 Break (3 min)
 - 16:43 Panel 4: The 2027 Ethereum Stack: Onchain Trust, Data and Trade Execution. Billy Luedtke (CEO, Intuition), Markus Schmitt (Fynd). Host: Marilyn
@@ -33,11 +33,11 @@ It is a free online conference, live on X. Four panels with speakers from the Et
 
 **Speakers**
 
-Joe Lubin, Barnabé Monnot (Ethlabs), Marius Smith (Ethereum Institutional), Mo Jalil (EthSystems), Jason Chaskin (Ethereum Foundation), David Walsh (Ethereum Institutional), Binji (Ethlabs), Joseph Chalom (SharpLink), Julian Zawistowski (Golem), Michael Kriak (Consensys), Billy Luedtke (CEO, Intuition, @0xbilly), Markus Schmitt (Fynd, @haikane), William Mougayar (host, panel 3).
+Joe Lubin, Barnabé Monnot (Ethlabs), Marius Smith (Ethereum Institutional), Mo Jalil (EthSystems), Jason Chaskin (Ethereum Foundation), David Walsh (Ethereum Institutional), Binji (Ethlabs), Griff Green (Co-founder, Giveth and Dappnode, @griffgreen), Joseph Chalom (SharpLink), Julian Zawistowski (Golem), Michael Kriak (Consensys), Billy Luedtke (CEO, Intuition, @0xbilly), Markus Schmitt (Fynd, @haikane), William Mougayar (host, panel 3).
 
 **Who it is for**
 
-- Believers: see how the four organisations work together and what each one owns in 2027.
+- Believers: see how the organisations work together and what each one owns in 2027.
 - Traders: hear the institutional case for ETH from the people holding it and building on it.
 - New people: get clear reasons to care about Ethereum.
 
