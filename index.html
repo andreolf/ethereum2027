@@ -664,12 +664,13 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
 .partners{padding-top:72px;padding-bottom:72px}
 .partners .sph h2.h1l{white-space:normal}
 .partners .sph{padding-bottom:28px}
-.plogos{display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:88px;row-gap:18px;align-items:end;justify-content:start;padding:8px 24px 0}
+.plogos{display:grid;grid-template-columns:auto auto auto;grid-template-rows:auto auto;column-gap:64px;row-gap:18px;align-items:end;justify-content:start;padding:8px 24px 0}
 .plog{display:grid;grid-template-rows:subgrid;grid-row:span 2;align-items:end;justify-items:start;color:#0b0a12}
 .plog img{display:block;width:auto;max-width:100%;background:transparent;border:0}
 .plog.present img{height:96px}
 .plog:not(.present) img{height:42px}
 .plog .fynd-dark{display:none}
+.plog img.giveth{filter:brightness(0)}
 @media(max-width:760px){
   .partners{padding-top:44px;padding-bottom:48px}
   .plogos{grid-template-columns:1fr;grid-template-rows:none;row-gap:32px;padding:0 16px}
@@ -796,7 +797,7 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
 
 
 <section class="spk" id="speakers" aria-label="Speakers">
-  <div class="sph"><p class="mono">[ 02 ] Speakers</p><h2 class="d h1l">Who is on stage</h2><p class="mono">Speakers from the Ethereum Foundation, Ethlabs, Ethereum Institutional, EthSystems, Giveth, Dappnode, Intuition, Fynd and leading ETH holders. Follow @marilyn100x and @francescoswiss on X for the stream.</p></div>
+  <div class="sph"><p class="mono">[ 02 ] Speakers</p><h2 class="d h1l">Who is on stage</h2><p class="mono">Speakers from the Ethereum Foundation, Ethlabs, Ethereum Institutional, EthSystems, TheDAO Security Fund, Intuition, Fynd and leading ETH holders. Follow @marilyn100x and @francescoswiss on X for the stream.</p></div>
   <div class="spg" id="spg"></div>
 </section>
 
@@ -852,6 +853,10 @@ html.js:not(.rm) .rt .c.k{color:#0b0a12}
       <span class="mono">Sponsor</span>
       <img class="fynd-light" src="assets/fynd-logo-black.png" alt="Fynd">
     </a>
+    <a class="plog" href="https://giveth.io" target="_blank" rel="noopener">
+      <span class="mono">Sponsor</span>
+      <img class="giveth" src="assets/giveth-logo.svg" alt="Giveth">
+    </a>
   </div>
 </section>
 
@@ -887,7 +892,7 @@ const SPEAKERS = [
   { id: 'jason-chaskin', name: 'Jason Chaskin', org: 'Ethereum Foundation', role: 'Speaker', panels: [2], x: 'https://x.com/jchaskin22' },
   { id: 'david-walsh', name: 'David Walsh', org: 'Ethereum Institutional', role: 'Speaker', panels: [2] },
   { id: 'binji', name: 'Binji', org: 'Ethlabs', role: 'Speaker', panels: [2], x: 'https://x.com/binji_x' },
-  { id: 'griff-green', name: 'Griff Green', org: 'Co-founder, Giveth and Dappnode', role: 'Speaker', panels: [2], x: 'https://x.com/griffgreen' },
+  { id: 'griff-green', name: 'Griff Green', org: 'TheDAO Security Fund', role: 'Speaker', panels: [2], x: 'https://x.com/griffgreen' },
   { id: 'joseph-chalom', name: 'Joseph Chalom', org: 'SharpLink', role: 'Speaker', panels: [3] },
   { id: 'julian-zawistowski', name: 'Julian Zawistowski', org: 'Golem', role: 'Speaker', panels: [3] },
   { id: 'michael-kriak', name: 'Michael Kriak', org: 'CEO, Consensys', role: 'Speaker', panels: [3] },
@@ -900,7 +905,7 @@ const SCHEDULE = [
   { kind: 'panel', label: 'Opening fireside', dur: '15 min', title: 'Ethereum in 2027: a conversation with Joe Lubin', desc: 'Joe Lubin, co-founder of Ethereum, CEO of MetaMask and Executive Chairman of Consensys, on the state of the ecosystem, the quantum-safe transition and what comes next. In conversation with Francesco Andreoli.', et: '9:00 to 9:15 AM', ist: '7:30 to 7:45 PM', utc: '14:00 to 14:15', hosts: ['francesco'], speakers: ['joe-lubin'], open: false },
   { kind: 'panel', n: 1, dur: '40 min', title: '2026 in review and what to expect from Ethereum in 2027', desc: 'What changed on Ethereum this year, what ships next, and how the roadmap moves toward quantum safety and the AI era.', et: '9:15 to 9:55 AM', ist: '7:45 to 8:25 PM', utc: '14:15 to 14:55', hosts: ['marilyn'], speakers: ['barnabe-monnot', 'marius-smith', 'mo-jalil'], open: false },
   { kind: 'row', title: 'Break', et: '5 min' },
-  { kind: 'panel', n: 2, dur: '53 min', title: 'Who is doing what: EF, Ethlabs, Ethereum Institutional, EthSystems and Giveth', desc: 'Each organisation explains what it owns, how they work together and what to follow in 2027.', et: '10:00 to 10:53 AM', ist: '8:30 to 9:23 PM', utc: '15:00 to 15:53', hosts: ['marilyn', 'francesco'], speakers: ['jason-chaskin', 'david-walsh', 'mo-jalil', 'binji', 'griff-green'], open: false },
+  { kind: 'panel', n: 2, dur: '53 min', title: 'Who is doing what: EF, Ethlabs, Ethereum Institutional, EthSystems and TheDAO', desc: 'Each organisation explains what it owns, how they work together and what to follow in 2027.', et: '10:00 to 10:53 AM', ist: '8:30 to 9:23 PM', utc: '15:00 to 15:53', hosts: ['marilyn', 'francesco'], speakers: ['jason-chaskin', 'david-walsh', 'mo-jalil', 'binji', 'griff-green'], open: false },
   { kind: 'row', title: 'Break', et: '2 min' },
   { kind: 'panel', n: 3, dur: '45 min', title: 'The institutional case for ETH in 2027', desc: 'Treasury companies, institutions and long-term builders on why they hold ETH and build on Ethereum, and what they need from it next.', et: '10:55 to 11:40 AM', ist: '9:25 to 10:10 PM', utc: '15:55 to 16:40', hosts: ['william-mougayar'], speakers: ['joseph-chalom', 'michael-kriak', 'julian-zawistowski'], open: false },
   { kind: 'row', title: 'Break', et: '3 min' },
@@ -909,7 +914,7 @@ const SCHEDULE = [
 ];
 const HOSTS = { marilyn: { name: 'Marilyn', img: 'images/marilyn.jpg' }, francesco: { name: 'Francesco', img: 'images/francesco-andreoli.jpg' } };
 const AUDIENCE = [
-  ['Believers', 'See how the EF, Ethlabs, Ethereum Institutional, EthSystems and Giveth work together, and what each one owns in 2027.'],
+  ['Believers', 'See how the EF, Ethlabs, Ethereum Institutional, EthSystems and TheDAO work together, and what each one owns in 2027.'],
   ['Traders', 'Hear the institutional case for ETH from the treasury companies and institutions holding it and building on it.'],
   ['New people', 'Get clear reasons to believe in Ethereum: safe for the age of quantum computing and AI, and built to hold value.']
 ];
